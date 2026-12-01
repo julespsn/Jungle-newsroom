@@ -1,0 +1,263 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Tuesday 1 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Litter-picking creator turned away from Old Trafford",
+    "headline": "*Litter-picking creator* turned away from Old Trafford",
+    "what": "Anonymous creator Daily Rubbish, who has over a million followers according to SPORTbible, posted an Instagram reel litter-picking at UK grounds. Portsmouth, Burton, Coventry and Huddersfield welcomed him. At Old Trafford, a staffer asked for club clearance first, citing insurance, per SPORTbible. Fans joked in the comments.",
+    "why": "A feel-good creator format with an easy Man Utd hook.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Instagram",
+    "source": "SPORTbible, 30 Nov",
+    "credit": "SPORTbible / @dailyrubbishreels",
+    "url": "https://www.sportbible.com/football/premier-league/litter-pick-manchester-united-influencer-291760-20261130",
+    "image": "images/dailyrubbish.jpg"
+   },
+   {
+    "short": "Fan wins £1m on Super 6 despite one wrong scoreline",
+    "headline": "Fan wins *£1m on Super 6* despite one wrong scoreline",
+    "what": "A fan named Oliver from Crosby won £1m in Sky Sports’ free Super 6 by predicting five of six scorelines, including Arsenal 2-2 Man City, per SPORTbible. His one miss was Palace v Hull: he said 1-1 and Hull won 3-2. Fans joked about the VAR row in the replies.",
+    "why": "A rare weekend feel-good story with a nod to the VAR row.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "X & Instagram",
+    "source": "SPORTbible, 30 Nov",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/fan-wins-1-million-on-super-6-despite-getting-one-scoreline-wrong-786881-20261130"
+   },
+   {
+    "short": "“Man from accounting” steals Jason Derulo’s show in a suit",
+    "headline": "The “*man from accounting*” steals Jason Derulo’s show in a suit",
+    "what": "Chris Urteaga, dubbed the “man from accounting”, was pulled on stage in a grey suit to dance to Mi Chico at Jason Derulo’s Qatar Grand Prix gig, per LADbible. LADbible says Derulo’s post has millions of views and over 90,000 likes on Instagram. We have not checked the counts on the post.",
+    "why": "A classic office-worker meme format with a clear dance hook.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Instagram & TikTok",
+    "source": "LADbible, 30 Nov",
+    "credit": "LADbible / @jasonderulo",
+    "url": "https://www.ladbible.com/entertainment/music/man-responds-dancing-in-suit-jason-derulo-concert-music-394709-20261130",
+    "image": "images/derulo.jpg"
+   },
+   {
+    "short": "Clarkson's pub renames itself for a week",
+    "headline": "*Clarkson’s pub* renames itself for a week",
+    "what": "Jeremy Clarkson’s Oxfordshire pub, The Farmer’s Dog, becomes The Black Dog from 1 to 5 December to promote Hawkstone Black stout, per LADbible citing The Sun. The new sign shows a black Labrador and the pub is running five days of British food and beer.",
+    "why": "A pub-sign stunt that works as a brand activation in Christmas pub season.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Instagram & X",
+    "source": "LADbible, 30 Nov (citing The Sun)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/entertainment/celebrity/jeremy-clarkson-change-name-of-his-pub-after-sign-change-099436-20261130",
+    "image": "images/clarkson.jpg"
+   },
+   {
+    "short": "Columnist apologises after calling a station cat's fund a “racket”",
+    "headline": "Columnist apologises after calling a *station cat’s* fund a “racket”",
+    "what": "Telegraph columnist William Sitwell apologised on Instagram after a 28 November column called a GoFundMe for Stourbridge Junction station cat George a “racket”, per LADbible. It says the fund has raised £62,058, and Stourbridge MP Cat Eccles called the column “cruel”. We have not opened the column itself.",
+    "why": "A pet-fundraiser backlash that reaches animal and news audiences.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Instagram & X",
+    "source": "LADbible, 30 Nov (single source)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/news/uk-news/stourbridge-station-cat-george-william-sitwell-gofundme-apology-318630-20261130"
+   }
+  ],
+  "platform": [
+   {
+    "short": "X opens video editing, carousels and clipping to everyone",
+    "headline": "*X* opens video editing, carousels and clipping to everyone",
+    "what": "X says video tools that were in testing are now open to all: one-tap horizontal-to-vertical conversion, auto-captions, carousels of up to 20 items and clipping of 5 to 60 seconds from videos over two minutes. X says clips credit the original and both sides can earn, per Social Media Today.",
+    "why": "A reuse and credit mechanic that affects how brands clip content.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "X",
+    "source": "Social Media Today, 28 Nov",
+    "credit": "X via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/x-expands-access-to-video-creation-features/875824/"
+   },
+   {
+    "short": "YouTube brings its Ask chatbot to livestreams",
+    "headline": "*YouTube* brings its Ask chatbot to livestreams",
+    "what": "YouTube is extending its Ask YouTube AI chatbot to livestreams, so viewers can ask about on-screen action without pausing, per Social Media Today. CEO Neal Mohan announced it on X. It is limited to selected streams for now.",
+    "why": "AI moves into live viewing. Relevant to live events and commerce.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "Social Media Today, 30 Nov",
+    "credit": "YouTube via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/youtube-expands-ai-chatbot-to-livestreams/875938/"
+   },
+   {
+    "short": "TikTok premieres Mariah Carey's O2 Christmas concert live",
+    "headline": "*TikTok* premieres Mariah Carey’s O2 Christmas concert live",
+    "what": "TikTok announced an exclusive LIVE Premiere of Mariah Carey’s Christmastime LIVE from London’s O2 Arena on Monday 30 November, 8.30pm GMT. TikTok says All I Want for Christmas Is You has appeared in 108m videos with 162bn views. Colgate sponsored the in-app event.",
+    "why": "The festive branded-live season has started on TikTok.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "TikTok",
+    "source": "TikTok Newsroom, 30 Nov",
+    "credit": "TikTok Newsroom",
+    "url": "https://newsroom.tiktok.com/its-tiiiime-mariah-carey-brings-the-magic-of-christmas-to-tiktok-with-mariah-careys-christmastime-live?lang=en",
+    "image": "images/mariah.jpg"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "1-5 Dec",
+   "title": "Clarkson’s pub is The Black Dog",
+   "note": "Renamed for the week, per LADbible."
+  },
+  {
+   "when": "Thu 10 Dec",
+   "title": "The Game Awards on TikTok",
+   "note": "Streams live from Los Angeles. Start time not stated, per TikTok."
+  },
+  {
+   "when": "Wed 16 Dec",
+   "title": "Avengers: Doomsday",
+   "note": "“Only in cinemas 16 December”, per Disney UK."
+  },
+  {
+   "when": "Mon 21 Dec",
+   "title": "To Die For Love",
+   "note": "All 81 episodes of the TikTok micro-series release at once, per TikTok."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Avengers: Doomsday",
+     "idea": "A countdown post to 16 December, using approved assets only.",
+     "note": "Date per Disney UK. No spoilers or plot detail."
+    },
+    {
+     "from": "Mariah Carey on TikTok",
+     "idea": "A “first festive song of the year” prompt for Disney fans.",
+     "note": "Don’t use Mariah’s name or music without clearance."
+    }
+   ],
+   "watch": "Check Hexed and Avengers dates and assets with Disney UK before anything goes out."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Daily Rubbish",
+     "idea": "A “family tidy-up challenge” using a good-deed format.",
+     "note": "Keep children’s faces and any real settings out of shot."
+    },
+    {
+     "from": "Derulo dance",
+     "idea": "A “who dances in the family?” prompt.",
+     "note": "No children dancing without parental approval."
+    }
+   ],
+   "watch": "No box-office, ratings or comparison claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Christmas pub season",
+     "idea": "A cosy “festive gift wall” display post.",
+     "note": "Only products in stock. No price claims without approval."
+    },
+    {
+     "from": "Avengers: Doomsday",
+     "idea": "A product-first countdown, if Disney Store has confirmed items.",
+     "note": "Licensing sign-off before any Marvel content."
+    }
+   ],
+   "watch": "No Marvel content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Festive hosting",
+     "idea": "A “Christmas pasta for a crowd” idea.",
+     "note": "Recipe must be tested and approved by Mutti."
+    },
+    {
+     "from": "Man from accounting",
+     "idea": "A “desk lunch upgrade” format, light and playful.",
+     "note": "Don’t reference the Derulo video or the people in it."
+    }
+   ],
+   "watch": "Don’t name pubs, brands or celebrities in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "December",
+     "idea": "A “keep the routine going through December” short plan.",
+     "note": "Health claims within approved wording only."
+    },
+    {
+     "from": "Super 6 win",
+     "idea": "A “prediction” style fan poll, no gambling references.",
+     "note": "No betting or prize language."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Mariah Carey on TikTok",
+     "idea": "A “festive sofa” soundtrack-style post.",
+     "note": "No music or artist references without clearance."
+    },
+    {
+     "from": "Christmas pub season",
+     "idea": "A “cosy sofa” seasonal shot.",
+     "note": "Any sale or price wording needs approval first."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
