@@ -1,0 +1,270 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Wednesday 2 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "M&S choc-and-clementine sandwich splits shoppers",
+    "headline": "M&S *choc-and-clementine sandwich* splits shoppers",
+    "what": "M&S has added a Chocolate and Clementine Sandwich to its Christmas range: clementine pieces and a creamy filling in cocoa bread with Belgian dark chocolate sauce. It costs £3 for half a sandwich, with 5% of sales going to Shelter, per FOODbible. FOODbible says shoppers are split, from “strangely wonderful” to “scraping the barrel”.",
+    "why": "M&S wins the quirky-sandwich chat every festive season. Easy taste-test content.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "TikTok & Instagram",
+    "source": "FOODbible, 30 Nov",
+    "credit": "M&S via FOODbible",
+    "url": "https://www.foodbible.com/news/uk-food/fans-praise-marks-spencer-chocolate-orange-sandwich-089843-20261130",
+    "image": "images/ms.jpg"
+   },
+   {
+    "short": "Easter eggs on shelves in December: shoppers divided",
+    "headline": "*Easter eggs* on shelves in December: shoppers divided",
+    "what": "FOODbible reports Easter chocolate is already on sale. The UK Food page shared photos of B&M stock, including a 1kg bag of Mini Eggs, Crème Eggs and Caramel Eggs. Commenters split between “never too early for Mini Eggs” and keeping the holidays in their own months. FOODbible gives no sales figures.",
+    "why": "Seasonal creep is evergreen comment bait before Christmas.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Facebook",
+    "source": "FOODbible, 1 Dec",
+    "credit": "Getty Images via FOODbible",
+    "url": "https://www.foodbible.com/news/uk-food/shoppers-divided-easter-eggs-appearing-before-christmas-392988-20261201",
+    "image": "images/easter.jpg"
+   },
+   {
+    "short": "Spotify Wrapped 2026: fans hunt for the drop date",
+    "headline": "*Spotify Wrapped 2026*: fans hunt for the drop date",
+    "what": "UNILAD reports Wrapped 2026 had not appeared by 1 December and Spotify had not announced a date. Fans expect Wednesday 2 December because Wrapped has launched on a Wednesday in each year from 2021 to 2025, per UNILAD. The date is fan speculation. Apple Music Replay landed on 30 November, per UNILAD.",
+    "why": "Wrapped day floods feeds with shareable data. Have reactive content ready.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "X, TikTok & Instagram",
+    "source": "UNILAD, 1 Dec",
+    "credit": "UNILAD / Spotify",
+    "url": "https://www.unilad.com/music/spotify-fans-share-clue-when-wrapped-could-be-released-this-year-845659-20261201",
+    "image": "images/wrapped.jpg"
+   },
+   {
+    "short": "Elliot Anderson's pickle juice moment sparks a brand cash-in",
+    "headline": "Elliot Anderson’s *pickle juice* moment sparks a brand cash-in",
+    "what": "SPORTbible reports Elliot Anderson waved away an energy gel and drank a small bottle of pickle juice during Man City’s draw at Arsenal. Pickle Up posted the footage on TikTok, saying “They thought he needed gels but really he needed us”, per SPORTbible. We have not opened the TikTok post.",
+    "why": "A fresh angle on a match everyone covered, with a quick brand reaction.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "TikTok & X",
+    "source": "SPORTbible, 30 Nov",
+    "credit": "Getty Images via SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/man-city/elliot-anderson-man-city-juice-arsenal-056761-20261130",
+    "image": "images/pickle.jpg"
+   },
+   {
+    "short": "Man Utd part ways with director of football Jason Wilcox",
+    "headline": "*Man Utd* part ways with director of football Jason Wilcox",
+    "what": "SPORTbible reports Manchester United have parted ways with director of football Jason Wilcox “by mutual agreement”, per the club’s statement, after the 4-0 defeat to Brentford. SPORTbible says United are 19th with one win in 12. Reports of other departures are unconfirmed.",
+    "why": "A new twist in the story that has driven football chat all week.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "X & Instagram",
+    "source": "SPORTbible, 1 Dec",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/man-utd/manchester-united-part-ways-with-director-of-football-jason-wilcox-640008-20261201"
+   }
+  ],
+  "platform": [
+   {
+    "short": "YouTube Recap 2026 rolls out globally",
+    "headline": "*YouTube Recap 2026* rolls out globally",
+    "what": "YouTube says Recap 2026 is “rolling out globally today”, 1 December. It has up to 13 cards, a scratch-off trivia section, a scrapbook going back up to six years, and a YouTube Music Recap. Find it from your profile picture or youtube.com/recap, with #YouTubeRecap.",
+    "why": "A shareable year-in-review hook for creators and brands.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "YouTube Official Blog, 1 Dec",
+    "credit": "YouTube",
+    "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+    "image": "images/recap.jpg"
+   },
+   {
+    "short": "Threads makes it easier to find and start communities",
+    "headline": "*Threads* makes it easier to find and start communities",
+    "what": "Meta says new Threads features “begin rolling out today”, 1 December. Users nominate topics that become communities via votes, get interest-based suggestions in For You and Search, and can use members-only replies. Meta says communities have grown more than fivefold since launch. Meta does not name rollout regions.",
+    "why": "Niche communities are a new place for brands to show up on Threads.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Threads",
+    "source": "Meta Newsroom, 1 Dec",
+    "credit": "Meta",
+    "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+    "image": "images/threads.jpg"
+   },
+   {
+    "short": "TikTok LIVE takes London Museum's new home on air",
+    "headline": "*TikTok LIVE* takes London Museum’s new home on air",
+    "what": "TikTok says two LIVE broadcasts on 24 November previewed London Museum’s new Smithfield site, hosted by creators @byjacklynn and @historyoflondon. TikTok reports 670,000 unique viewers and over 42 million impressions. The museum opened on 28 November. The figures are TikTok’s own.",
+    "why": "A UK culture-brand LIVE case study with first-party numbers.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "TikTok LIVE",
+    "source": "TikTok Newsroom UK, 1 Dec",
+    "credit": "TikTok Newsroom",
+    "url": "https://newsroom.tiktok.com/londons-history-comes-alive-on-tiktok-live-with-an-exclusive-preview-of-london-museum?lang=en-GB"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Wed 2 Dec",
+   "title": "Spotify Wrapped, maybe",
+   "note": "Fans expect it today. Spotify has not announced a date."
+  },
+  {
+   "when": "Thu 10 Dec",
+   "title": "The Game Awards on TikTok",
+   "note": "Streams live from Los Angeles. Start time not stated, per TikTok."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "World Darts Championship starts",
+   "note": "At Alexandra Palace until 3 Jan, per the venue."
+  },
+  {
+   "when": "18-24 Dec",
+   "title": "Christmas No.1 race",
+   "note": "Winner revealed Fri 25 Dec on Radio 1, per Official Charts."
+  },
+  {
+   "when": "Sun 20 Dec",
+   "title": "LinkedIn export changes",
+   "note": "Connection exports stop including email, per Social Media Today."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Spotify Wrapped",
+     "idea": "A “your year in Disney” fan prompt, as a lighter reactive post.",
+     "note": "No Spotify branding or fake stats. Approved assets only."
+    },
+    {
+     "from": "Christmas No.1 race",
+     "idea": "A “favourite Disney Christmas song” poll.",
+     "note": "Music clearance needed before any audio."
+    }
+   ],
+   "watch": "Check any Hexed or Avengers content with Disney UK before it goes out."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Seasonal creep",
+     "idea": "A “when does Christmas start in your house?” poll.",
+     "note": "Keep it light. No children in shot."
+    },
+    {
+     "from": "YouTube Recap",
+     "idea": "A “our family’s most-watched” prompt.",
+     "note": "No children’s data or accounts."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "M&S festive sandwich",
+     "idea": "A “festive taste-test” gift-guide idea using stock-in-hand products.",
+     "note": "Don’t name or compare other retailers."
+    },
+    {
+     "from": "Christmas No.1 race",
+     "idea": "A “Christmas playlist” post with gift picks.",
+     "note": "Music clearance needed before any audio."
+    }
+   ],
+   "watch": "No Marvel content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "M&S clementine sandwich",
+     "idea": "A “weird festive flavour, done well” tomato-and-cheese idea.",
+     "note": "Don’t name M&S. Recipe approved by Mutti."
+    },
+    {
+     "from": "Easter eggs in December",
+     "idea": "A “too early?” poll with a winter pasta twist.",
+     "note": "Keep it playful. No retailer names."
+    }
+   ],
+   "watch": "Don’t name retailers or competitors in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Pickle juice",
+     "idea": "A “cramp myths” explainer, with no health claims.",
+     "note": "No health or performance claims beyond the approved list."
+    },
+    {
+     "from": "Darts starts 11 Dec",
+     "idea": "A “winter training plan” short, no claims.",
+     "note": "Don’t reference the tournament name."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Spotify Wrapped",
+     "idea": "A “your sofa soundtrack of the year” idea.",
+     "note": "No Spotify branding or fake stats."
+    },
+    {
+     "from": "Seasonal creep",
+     "idea": "A “Christmas movie marathon” sofa shot.",
+     "note": "Any sale or price wording needs approval first."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
