@@ -1,0 +1,279 @@
+{
+ "edition": "Best of the week",
+ "coverTitle": "Best of the week",
+ "coverSub": "the stories that kept *growing*",
+ "dateLabel": "Friday 4 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Man Utd's week: a 4-0 loss, a departure and a P45",
+    "headline": "*Man Utd’s week*: a 4-0 loss, a departure and a P45",
+    "what": "Man Utd lost 4-0 to Brentford on 28 November. The club said director of football Jason Wilcox left “by mutual agreement” on 1 December. Newcastle then won 2-1 at St James’ Park on 2 December, per SPORTbible, which also reports a fan handing CEO Omar Berrada a P45 there. Further departures are unconfirmed.",
+    "why": "The story that kept growing all week, and it is still running.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "X & Instagram",
+    "source": "SPORTbible, 1-3 Dec",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/man-utd/man-utd-newcastle-omar-berrada-jason-wilcox-sacked-714557-20261203"
+   },
+   {
+    "short": "The VAR row after Arsenal 2-2 Man City rumbles on",
+    "headline": "The *VAR row* after Arsenal 2-2 Man City rumbles on",
+    "what": "Man City wrote to Pro Ref on 30 November asking for explanations of five decisions, including the late Gyokeres handball, per reports. Maresca said he was waiting for an apology. Reports differ on what Pro Ref has said, and we have not found a confirmed outcome. The handball view is an opinion.",
+    "why": "The week’s biggest football row, still without a clear answer.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "X",
+    "source": "Reports via Express & Star, Irish News and Al Jazeera, 30 Nov-1 Dec",
+    "credit": "Express & Star",
+    "url": "https://www.expressandstar.com/uk-sports/man-city-angry-at-lack-of-apology-over-five-disputed-decisions-at-arsenal-9383968"
+   },
+   {
+    "short": "Spotify Wrapped lands and fans build their own Audio Twin finder",
+    "headline": "*Spotify Wrapped* lands and fans build their own Audio Twin finder",
+    "what": "Spotify Wrapped 2026 launched on 2 December. Spotify’s Audio Twin feature will not name matched listeners, so a developer built a site where users upload their data to find a match, per LADbible. LADbible reports 30 “perfect twins” so far, from the site’s own figures. Data expires after 60 days.",
+    "why": "A launch that turned into its own reaction trend.",
+    "momentum": "Peaking",
+    "region": "Global",
+    "platform": "Spotify, X & Instagram",
+    "source": "LADbible, 3 Dec",
+    "credit": "Spotify",
+    "url": "https://www.ladbible.com/entertainment/music/woman-spotify-website-track-audio-twin-202-wrapped-162600-20261203",
+    "image": "images/wrapped.jpg"
+   },
+   {
+    "short": "Kamille confirmed as the UK's Eurovision 2027 entry",
+    "headline": "*Kamille* confirmed as the UK’s Eurovision 2027 entry",
+    "what": "Eurovision.com says the BBC has selected Kamille to sing for the UK at Eurovision 2027 in Burgas, Bulgaria. The final is on 15 May 2027. Eurovision.com says her song will be released at a later date. Other details of her career come from LADbible and are not confirmed here.",
+    "why": "A rumour-free confirmation that gives fans months to debate.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "X, TikTok & Instagram",
+    "source": "Eurovision.com, 2 Dec",
+    "credit": "Eurovision.com",
+    "url": "https://www.eurovision.com/stories/kamille-will-represent-united-kingdom-in-burgas/",
+    "image": "images/kamille.jpg"
+   },
+   {
+    "short": "The Christmas No.1 race fills up",
+    "headline": "The *Christmas No.1 race* fills up",
+    "what": "Official Charts lists the contenders for the UK’s 75th Christmas No.1. Lana Del Rey’s “Calico Christmas” and The Hawkstone Farmers Choir’s “Let’s Raise A Glass” are both listed as 4 December releases. The race runs 18 to 24 December, and the winner is revealed on Radio 1 on Christmas Day.",
+    "why": "Big names and campaign songs make it a social-first race.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "X, TikTok & Spotify",
+    "source": "Official Charts, undated page",
+    "credit": "Official Charts Company",
+    "url": "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/"
+   },
+   {
+    "short": "Tevez's farewell game: Messi and Rooney named, Ronaldo not",
+    "headline": "Tevez’s farewell game: *Messi and Rooney* named, Ronaldo not",
+    "what": "SPORTbible reports line-ups for Carlos Tevez’s farewell game on Sunday 20 December at La Bombonera. Messi and Wayne Rooney are listed on Tevez’s team, with Mancini coaching. Cristiano Ronaldo, widely reported as invited, is not on the latest teamsheet. The line-up poster comes via infobae.",
+    "why": "The Ronaldo question will keep football fans guessing until 20 December.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "X, Instagram & TikTok",
+    "source": "SPORTbible, 3 Dec",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/lionel-messi-wayne-rooney-carlos-tevezs-farewell-game-line-ups-347063-20261203"
+   }
+  ],
+  "platform": [
+   {
+    "short": "X opens video tools, carousels and clipping to everyone",
+    "headline": "*X* opens video tools, carousels and clipping to everyone",
+    "what": "X says tools that were in testing are open to all: segment recording, green screen, one-tap horizontal-to-vertical conversion, carousels of up to 20 and clipping of 5 to 60 seconds from videos over two minutes. X says clips credit the original and both sides can earn, per Social Media Today.",
+    "why": "A reuse and credit mechanic that affects how brands clip content.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "X",
+    "source": "Social Media Today, 28 Nov",
+    "credit": "X via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/x-expands-access-to-video-creation-features/875824/"
+   },
+   {
+    "short": "YouTube Recap 2026 rolls out globally",
+    "headline": "*YouTube Recap 2026* rolls out globally",
+    "what": "YouTube says Recap 2026 is “rolling out globally today”, 1 December, with up to 13 cards, a scratch-off trivia section, a scrapbook going back up to six years and a YouTube Music Recap. YouTube’s trends report in the same week is US-only.",
+    "why": "A shareable year-in-review hook for creators and brands.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "YouTube Official Blog, 1 Dec",
+    "credit": "YouTube",
+    "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+    "image": "images/recap.jpg"
+   },
+   {
+    "short": "Instagram and Facebook limit unlabelled realistic AI content",
+    "headline": "*Instagram and Facebook* limit unlabelled realistic AI content",
+    "what": "Meta says Instagram and Facebook will limit realistic AI images and video from recommendations unless creators disclose them or win a review, per Social Media Today. Facebook renames its “AI Creator” label “AI-generated Page”, and Instagram adds a “Captured by Camera” label. UK coverage is not specified.",
+    "why": "It affects every UK creator and publisher posting AI-assisted content.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Instagram & Facebook",
+    "source": "Social Media Today, 2 Dec",
+    "credit": "Meta via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "7-9 Dec",
+   "title": "Snap Specs on sale in Europe",
+   "note": "At UnitedXR in Brussels, per Social Media Today."
+  },
+  {
+   "when": "Thu 10 Dec",
+   "title": "Christmas Jumper Day",
+   "note": "Save the Children’s day. Groups can pick another date."
+  },
+  {
+   "when": "Thu 10 Dec",
+   "title": "The Game Awards",
+   "note": "Los Angeles show, streamed on TikTok. UK start is after midnight, per reports."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "Fury v Joshua on Netflix",
+   "note": "At the Principality Stadium, Cardiff, per Netflix."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "World Darts Championship starts",
+   "note": "At Alexandra Palace until 3 Jan, per the venue."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Spotify Wrapped",
+     "idea": "A “your year in Disney” fan prompt, with no Spotify branding.",
+     "note": "Approved assets only. No fake stats."
+    },
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “Disney jumper” fan-photo prompt for 10 Dec.",
+     "note": "Approved assets only. No children in shot."
+    }
+   ],
+   "watch": "Hexed’s second weekend is 4-6 Dec. No box-office comparisons in client posts."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “family jumper” photo prompt for 10 Dec.",
+     "note": "Keep children out of shot unless parents consent."
+    },
+    {
+     "from": "Spotify Wrapped",
+     "idea": "A “family song of the year” prompt.",
+     "note": "No Spotify branding or fake stats."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A gift-guide post for festive jumpers in stock.",
+     "note": "Only products in stock. No price claims without approval."
+    },
+    {
+     "from": "Christmas No.1 race",
+     "idea": "A “Christmas playlist” gift-guide post.",
+     "note": "Music clearance needed before any audio."
+    }
+   ],
+   "watch": "No Marvel content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Christmas No.1 race",
+     "idea": "A “Christmas playlist and pasta” post.",
+     "note": "No music or artist references without clearance."
+    },
+    {
+     "from": "Man Utd week",
+     "idea": "A “post-match comfort pasta” idea, no club marks.",
+     "note": "No club names or marks. Recipe approved by Mutti."
+    }
+   ],
+   "watch": "Don’t name clubs, retailers or competitors in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Spotify Wrapped",
+     "idea": "A “workout playlist of the year” prompt.",
+     "note": "Keep claims within the approved list. No Spotify branding."
+    },
+    {
+     "from": "World Darts starts 11 Dec",
+     "idea": "A light “winter training” short, no claims.",
+     "note": "Don’t reference the tournament name."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “jumper and sofa” cosy shot for 10 Dec.",
+     "note": "Any sale or price wording needs approval first."
+    },
+    {
+     "from": "Fury v Joshua on Netflix",
+     "idea": "A “best seat for the big fight” sofa post.",
+     "note": "No betting or fighter references. Approval needed."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
