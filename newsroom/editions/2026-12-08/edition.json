@@ -1,0 +1,268 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Tuesday 8 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Littler's Meta glasses walk-on may be banned at Ally Pally",
+    "headline": "Littler’s *Meta glasses walk-on* may be banned at Ally Pally",
+    "what": "Luke Littler wore Oakley Meta glasses on his walk-on at an exhibition against Gian van Veen in Hull, then posted a clip on Instagram, per SPORTbible. SPORTbible says PDC broadcast rules will likely ban them and that it has asked the PDC for comment. The likely ban is SPORTbible’s reading, not a PDC statement.",
+    "why": "Sport meets wearables just before the Worlds. Littler plays on 11 December.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Instagram & TikTok",
+    "source": "SPORTbible, 7 Dec",
+    "credit": "Getty Images via SPORTbible",
+    "url": "https://www.sportbible.com/darts/luke-littler-world-darts-championship-banned-473344-20261207",
+    "image": "images/littler.jpg"
+   },
+   {
+    "short": "FA Cup third-round draw: Chelsea v Man Utd, Bradford v Arsenal",
+    "headline": "FA Cup third-round draw: *Chelsea v Man Utd*, Bradford v Arsenal",
+    "what": "The FA Cup third-round draw, made on Monday 7 December, pairs Chelsea with Manchester United, Bradford City with Arsenal and Exeter City with Manchester City. Mansfield host Tottenham and Nottingham Forest face Liverpool, per SPORTbible. Ties are due around the weekend of 9 and 10 January.",
+    "why": "Instant banter for fan accounts, with lower-league upset hopes on show.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "X, Instagram & TikTok",
+    "source": "SPORTbible, 7 Dec",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/fa-cup-third-round-draw-arsenal-liverpool-man-utd-436143-20261207",
+    "image": "images/facup.jpg"
+   },
+   {
+    "short": "Coffee fans fume over a rumoured 25p “latte levy”",
+    "headline": "Coffee fans fume over a rumoured 25p “*latte levy*”",
+    "what": "A possible 25p charge on takeaway hot drinks in disposable cups, dubbed the “latte levy”, has coffee fans fuming online, per FOODbible. Defra is gathering business views on packaging waste and said: “We won’t be introducing a ‘latte levy’.” FOODbible does not say who proposed the levy.",
+    "why": "Everyday-cost outrage plus a government denial makes for a hot-take cycle.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Facebook & X",
+    "source": "FOODbible, 7 Dec",
+    "credit": "Getty Images via FOODbible",
+    "url": "https://www.foodbible.com/news/coffee-fans-fume-proposed-twenty-five-pence-latte-levy-180569-20261207",
+    "image": "images/latte.jpg"
+   },
+   {
+    "short": "Cantona moved by Ferguson's 1997 letter in a new documentary",
+    "headline": "*Cantona* moved by Ferguson’s 1997 letter in a new documentary",
+    "what": "Cantona: Flower of Evil, a 115-minute documentary released on Monday, features Sir Alex Ferguson reading Cantona a letter dated 18 August 1997, per SPORTbible. Cantona told SPORTbible it was very emotional and called Ferguson “one of the greatest men I ever met”. David Beckham also appears. SPORTbible does not say where it can be watched.",
+    "why": "A feel-good United story after weeks of protest coverage.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Facebook, X & Instagram",
+    "source": "SPORTbible, 7 Dec",
+    "credit": "Getty Images via SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/man-utd/eric-cantona-moved-to-tears-over-sir-alex-ferguson-comments-interview-273304-20261207",
+    "image": "images/cantona.jpg"
+   },
+   {
+    "short": "Ryan Murphy: the Glee revival is “a bigger swing”",
+    "headline": "Ryan Murphy: the *Glee revival* is “a bigger swing”",
+    "what": "Ryan Murphy told Deadline the Glee revival is “not a reboot” but “a bigger swing”, set in contemporary times with new characters, per LADbible. LADbible says it is greenlit at Disney+ and Hulu. No cast is confirmed. LADbible says Variety reported Lea Michele would like to take part. No premiere date is given.",
+    "why": "A big fandom nostalgia story with a Disney+ link. Cast guessing fills the comments.",
+    "momentum": "Rising",
+    "region": "US & UK",
+    "platform": "X, TikTok & Instagram",
+    "source": "LADbible, 8 Dec (single source)",
+    "credit": "LADbible, citing Deadline and Variety",
+    "url": "https://www.ladbible.com/entertainment/disney/ryan-murphy-promises-glee-revival-will-be-bigger-swing-not-a-reboot-568439-20261208"
+   }
+  ],
+  "platform": [
+   {
+    "short": "TikTok tests featured comments inside search results",
+    "headline": "*TikTok* tests featured comments inside search results",
+    "what": "TikTok is testing a “featured comments” box in some search results, with a “see more” option for a longer list of top comments and like counts, per Social Media Today. The source is app researcher Radu Oncescu, who posted examples on Threads. It reads as a test, and TikTok has not commented.",
+    "why": "Comments become searchable content, which could change how brand searches look.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "TikTok",
+    "source": "Social Media Today, 7 Dec",
+    "credit": "Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
+   },
+   {
+    "short": "Meta's Muse AI agent app launches across the EU",
+    "headline": "*Meta’s Muse* AI agent app launches across the EU",
+    "what": "Social Media Today reports EU users can now download Meta’s Muse agent app, for adults 18 and over, on iOS, Android and web. It is already live in the UK, US and other markets. Meta says users choose what it can access and approve key actions. EU regulators are reportedly in talks with Meta over the Digital Markets Act.",
+    "why": "A big Meta AI product reaches the EU after the UK.",
+    "momentum": "Rising",
+    "region": "EU",
+    "platform": "Meta",
+    "source": "Social Media Today, 7 Dec",
+    "credit": "Meta via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/"
+   },
+   {
+    "short": "YouTube launches an Insights dashboard for marketers",
+    "headline": "*YouTube* launches an Insights dashboard for marketers",
+    "what": "Google has launched YouTube Insights, the successor to Insights Finder, rolling out to eligible advertisers and agencies. Google says it uses Google AI to spot breakout trends and creator-led conversations, shows brand presence across paid and organic in beta, and gives audience insight. UK availability is not stated.",
+    "why": "A new trend-spotting tool for brands and agencies working with creators.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "Google, 3 Dec; Social Media Today, 7 Dec",
+    "credit": "Google",
+    "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Thu 10 Dec",
+   "title": "Christmas Jumper Day",
+   "note": "Save the Children’s day, per LBC."
+  },
+  {
+   "when": "Thu 10 Dec",
+   "title": "The Game Awards",
+   "note": "Los Angeles show. GTA VI leads with 8 nominations, per Gematsu."
+  },
+  {
+   "when": "10-11 Dec",
+   "title": "Snap’s first SPECS Hack",
+   "note": "Brussels, with about $100,000 in prizes, per Social Media Today."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "Fury v Joshua",
+   "note": "Cardiff, for the WBA (Super) heavyweight title, per SPORTbible."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "Littler v Kist",
+   "note": "First round of the World Darts Championship, per SPORTbible."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Glee revival at Disney+",
+     "idea": "A light “which show do you want back?” fan prompt.",
+     "note": "Don’t name the Glee cast or confirm anything. Disney UK approval first."
+    },
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “Disney jumper” fan-photo prompt for 10 Dec.",
+     "note": "Approved assets only. No children in shot."
+    }
+   ],
+   "watch": "Check any Hexed or Avengers content with Disney UK before it goes out."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “family jumper” photo prompt for 10 Dec.",
+     "note": "Keep children out of shot unless parents consent."
+    },
+    {
+     "from": "Cantona documentary",
+     "idea": "A “family football memories” prompt.",
+     "note": "No club marks or footage without clearance."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A gift-guide post for festive jumpers in stock.",
+     "note": "Only products in stock. No price claims without approval."
+    },
+    {
+     "from": "Glee revival at Disney+",
+     "idea": "A “Disney+ nostalgia” gift idea, if Disney Store approves.",
+     "note": "Don’t name shows or cast without licensing sign-off."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Latte levy row",
+     "idea": "A “cosy winter lunch” idea on a budget-friendly pasta.",
+     "note": "Don’t reference the levy or the government. Recipe approved by Mutti."
+    },
+    {
+     "from": "FA Cup draw",
+     "idea": "A “cup-night supper” post, no club marks.",
+     "note": "No club or competition names."
+    }
+   ],
+   "watch": "Don’t name clubs, competitions or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Littler’s Meta glasses",
+     "idea": "A “pre-match routine” short, no claims.",
+     "note": "Don’t name Littler, the PDC or brands."
+    },
+    {
+     "from": "Fury v Joshua",
+     "idea": "A “fight-week training” explainer, with no claims.",
+     "note": "No fighter names or betting references."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “jumper and sofa” cosy shot for 10 Dec.",
+     "note": "Any sale or price wording needs approval first."
+    },
+    {
+     "from": "FA Cup draw",
+     "idea": "A “best seat for cup night” sofa post.",
+     "note": "No club names or betting references. Approval needed."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
