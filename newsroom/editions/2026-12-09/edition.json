@@ -1,0 +1,257 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Wednesday 9 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Duolingo takes a dig at Trent Alexander-Arnold",
+    "headline": "*Duolingo* takes a dig at Trent Alexander-Arnold",
+    "what": "Duolingo's social account quote-reposted its own June 2025 joke “Thanks for your 1000-day Spanish streak Trent!” with a new line: “We only taught him Spanish, not football.” SPORTbible says it came a day before Real Madrid played Arsenal and that he has not started in four straight Madrid games.",
+    "why": "A brand takes a cheeky swipe at an England player. Single source, the original post was not checked.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Social (platform not named)",
+    "source": "SPORTbible, 8 Dec (single source)",
+    "credit": "Agency photo via SPORTbible",
+    "url": "https://www.sportbible.com/football/la-liga/real-madrid/trent-alexander-arnold-duolingo-unprovoked-dig-875271-20261208",
+    "image": "images/duolingo.jpg"
+   },
+   {
+    "short": "Billie Eilish blanks on her follower count in Vanity Fair",
+    "headline": "*Billie Eilish* blanks on her follower count in Vanity Fair",
+    "what": "Asked in her Vanity Fair “Same Interview” how many Instagram followers she has, Eilish said “I have no idea. 120 -” before someone backstage said 123, per UNILAD. Fans on X read it as a drop; UNILAD puts it at 123m against 124m last year and notes Instagram account clean-ups in May and November 2026.",
+    "why": "A relatable moment that fans turned into a numbers debate. The “drop” is fan speculation.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "X & Instagram",
+    "source": "UNILAD, 8 Dec (single source)",
+    "credit": "Vanity Fair via UNILAD",
+    "url": "https://www.unilad.com/celebrity/billie-eilish-vanity-fair-fans-notice-detail-lost-millions-followers-136327-20261208"
+   },
+   {
+    "short": "Cameron Diaz on Zendaya playing her daughter in Shrek 5",
+    "headline": "*Cameron Diaz* on Zendaya playing her daughter in Shrek 5",
+    "what": "Diaz told Entertainment Tonight her first reaction was “Are you kidding me?” and joked that Law Roach would need to style everyone, Mike Myers included, per UNILAD. UNILAD says Shrek 5 is due in summer 2027.",
+    "why": "Animated-sequel buzz and a celebrity pairing that fans enjoy. No virality figures reported.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Facebook",
+    "source": "UNILAD, 8 Dec (single source)",
+    "credit": "Agency photo via UNILAD",
+    "url": "https://www.unilad.com/celebrity/cameron-diaz-reaction-learning-zendaya-will-play-daughter-shrek-five-080501-20261208",
+    "image": "images/shrek.jpg"
+   },
+   {
+    "short": "Man City's Ait-Nouri clears his Instagram posts",
+    "headline": "*Man City's Ait-Nouri* clears his Instagram posts",
+    "what": "SPORTbible says the Man City left-back removed nearly all his Instagram posts, leaving only two, while his bio still tags City. It links this to limited playing time and calls a January move speculation.",
+    "why": "Transfer-window chatter starts early. Speculation only, nothing confirmed.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Instagram",
+    "source": "SPORTbible, 7 Dec (single source)",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/man-city/player-deletes-social-media-posts-brutal-wipe-766735-20261207"
+   }
+  ],
+  "platform": [
+   {
+    "short": "Pinterest Predicts 2027 names 21 trends",
+    "headline": "*Pinterest* Predicts 2027 names 21 trends",
+    "what": "Pinterest released its Predicts 2027 report with 21 trends expected to grow next year, per Social Media Today. Pinterest says it draws on more than 80 billion monthly searches and has been 90% accurate over seven years. Those are Pinterest's own claims.",
+    "why": "A ready-made trend list for planning 2027 content.",
+    "momentum": "Peaking",
+    "region": "Global",
+    "platform": "Pinterest",
+    "source": "Social Media Today, 8 Dec",
+    "credit": "Pinterest via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/pinterest-shares-2027-predictions/876755/",
+    "image": "images/pinterest.jpg"
+   },
+   {
+    "short": "WhatsApp rolls out an in-chat Scam Alert",
+    "headline": "*WhatsApp* rolls out an in-chat Scam Alert",
+    "what": "WhatsApp is rolling out an optional Scam Alert that warns users in-chat when a message or contact may be a scam, per Social Media Today. It runs on the phone with an on-device model, so message content is not sent to Meta. WhatsApp says it can make mistakes. UK availability is not stated.",
+    "why": "A trust and safety feature that matters for brands using messaging.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "WhatsApp",
+    "source": "Social Media Today, 8 Dec",
+    "credit": "WhatsApp via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/whatsapp-rolls-out-in-stream-scam-alerts/876765/",
+    "image": "images/whatsapp.jpg"
+   },
+   {
+    "short": "Threads explains how its feed picks posts",
+    "headline": "*Threads* explains how its feed picks posts",
+    "what": "Threads says there is no single shared feed: it predicts how each user will respond and shows a post to a small group first, then to more people if they respond well, per Social Media Today. Replies are treated as posts and can reach non-followers.",
+    "why": "Guidance, not a launch, but it helps explain reach on Threads.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Threads",
+    "source": "Social Media Today, 7 Dec",
+    "credit": "Threads via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
+    "image": "images/threads.jpg"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Thu 10 Dec",
+   "title": "Christmas Jumper Day",
+   "note": "Save the Children’s day, per LBC."
+  },
+  {
+   "when": "Thu 10 Dec",
+   "title": "The Game Awards",
+   "note": "Los Angeles show. GTA VI leads with 8 nominations, per Gematsu."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "Fury v Joshua",
+   "note": "Cardiff, for the WBA (Super) heavyweight title, per SPORTbible."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "Littler v Kist",
+   "note": "First round of the World Darts Championship, per SPORTbible."
+  },
+  {
+   "when": "Sun 13 Dec",
+   "title": "BBC Sports Personality of the Year",
+   "note": "BBC One and iPlayer from 5.45pm, per search results."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “which Disney jumper are you?” fan prompt for 10 Dec.",
+     "note": "Use cleared character art only. Disney UK approval first."
+    },
+    {
+     "from": "Pinterest Predicts 2027",
+     "idea": "Test a Pinterest-style “mood board” format for a Disney+ title.",
+     "note": "Don’t quote Pinterest’s accuracy claims."
+    }
+   ],
+   "watch": "Check any Hexed or Avengers content with Disney UK before it goes out."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “family jumper” photo prompt for 10 Dec.",
+     "note": "Keep children out of shot unless parents consent."
+    },
+    {
+     "from": "WhatsApp Scam Alert",
+     "idea": "A short “share with grandparents” safety tip for the family group chat.",
+     "note": "Don’t claim UK availability until confirmed. Parent-safe wording."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A gift-guide post for festive jumpers in stock.",
+     "note": "Only products in stock. No price claims without approval."
+    },
+    {
+     "from": "Pinterest Predicts 2027",
+     "idea": "A “gift ideas to save” board for the weeks before Christmas.",
+     "note": "Product availability to be confirmed by the client."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Billie Eilish follower moment",
+     "idea": "A light “I have no idea… how many tins are in my cupboard” joke.",
+     "note": "Don’t name Eilish or Vanity Fair. Keep it generic."
+    },
+    {
+     "from": "Pinterest Predicts 2027",
+     "idea": "A winter pasta board for the cold weeks.",
+     "note": "Recipe approved by Mutti."
+    }
+   ],
+   "watch": "Don’t name celebrities, clubs or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Threads feed explainer",
+     "idea": "Post short training tips as a Threads thread to test reach.",
+     "note": "No health or performance claims beyond the approved list."
+    },
+    {
+     "from": "Fury v Joshua",
+     "idea": "A “fight-week training” explainer, with no claims.",
+     "note": "No fighter names or odds."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Christmas Jumper Day",
+     "idea": "A “jumper and sofa” cosy shot for 10 Dec.",
+     "note": "Any sale or price wording needs approval first."
+    },
+    {
+     "from": "Duolingo’s cheeky post",
+     "idea": "A light, self-aware sofa joke in the same playful tone.",
+     "note": "Don’t name Duolingo or the player. Client approval first."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
