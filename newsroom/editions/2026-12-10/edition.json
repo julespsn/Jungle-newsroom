@@ -1,0 +1,255 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Thursday 10 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Fury and Joshua's final news conference descends into chaos",
+    "headline": "*Fury and Joshua's* final news conference descends into chaos",
+    "what": "A coin toss, about 20 minutes of near-constant arguing and a decade of grievances spilled out as Tyson Fury and Anthony Joshua's final news conference descended into disorder, per BBC Sport. Fury won the toss to decide who walks to the ring last ahead of Friday's heavyweight fight in Cardiff.",
+    "why": "Fight-week drama made for clipping, with the fight on 11 December.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "X, Instagram & TikTok",
+    "source": "BBC Sport, 9 Dec",
+    "credit": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o"
+   },
+   {
+    "short": "Taskmaster announces a live arena tour",
+    "headline": "*Taskmaster* announces a live arena tour",
+    "what": "Greg Davies and Alex Horne are going on The Taskmaster Live On Stage tour, with 12 arena shows across the UK and Ireland, then Madison Square Garden in New York and three nights at the Hollywood Bowl in Los Angeles, per Metro. Dates and on-sale details were not in the article.",
+    "why": "A big comedy-brand moment that fans will quickly turn into task jokes.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Social (platform not named)",
+    "source": "Metro, 9 Dec (single source)",
+    "credit": "Agency photo via Metro",
+    "url": "https://metro.co.uk/2026/12/09/taskmaster-taking-worlds-famous-arena-huge-worldwide-tour-29841832/",
+    "image": "images/taskmaster.jpg"
+   },
+   {
+    "short": "Jack Black swears live on This Morning",
+    "headline": "*Jack Black* swears live on This Morning",
+    "what": "Jack Black, promoting Jumanji: Open World, mixed up Cate Blanchett and Kate Winslet when asked about The Holiday, was corrected by Cat Deeley, then asked “Did I f*** it up?” on live TV, and the hosts apologised, per Metro.",
+    "why": "A classic live-TV slip that spreads as a clip. The original clip was not checked.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "X & TikTok",
+    "source": "Metro, 9 Dec (single source)",
+    "credit": "Agency photo via Metro",
+    "url": "https://metro.co.uk/2026/12/09/this-morning-hosts-forced-apologise-jack-black-swears-live-tv-29842999/",
+    "image": "images/jackblack.jpg"
+   },
+   {
+    "short": "Walkers names Salt & Pepper Chicken its Do Us A Flavour winner",
+    "headline": "*Walkers* names Salt & Pepper Chicken its Do Us A Flavour winner",
+    "what": "Salt & Pepper Chicken, created by supply teacher Lydia Houghton from Malmesbury, won Walkers' Do Us A Flavour 2026 after about 11 months on shelf, per Metro. It joins the permanent range and she wins a share of sales up to £500,000.",
+    "why": "A friendly UK food-vote story, revealed as a Metro exclusive. No Walkers page was checked.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Facebook & Instagram",
+    "source": "Metro, 10 Dec (single source)",
+    "credit": "Metro",
+    "url": "https://metro.co.uk/2026/12/10/walkers-just-added-best-new-flavour-years-permanent-crisp-range-29843206/"
+   },
+   {
+    "short": "The Russos ask fans not to spoil Avengers: Doomsday",
+    "headline": "*The Russos* ask fans not to spoil Avengers: Doomsday",
+    "what": "Directors Anthony and Joe Russo posted a letter on Instagram asking fans to “keep what you see to yourself” so everyone gets the same first viewing, as with Endgame, per BBC News. The film is out next week.",
+    "why": "A no-spoilers pledge moment. Nothing about the plot is mentioned. The original post was not opened.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Instagram",
+    "source": "BBC News, 9 Dec",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo"
+   }
+  ],
+  "platform": [
+   {
+    "short": "Instagram launches ReelTalk, a podcast on how its algorithms work",
+    "headline": "*Instagram* launches ReelTalk, a podcast on how its algorithms work",
+    "what": "Meta says ReelTalk, hosted by creator Jimmy Rees, puts people's algorithm questions to Instagram's Tessa Lyons. It says there is “no single Instagram algorithm” because Feed, Stories, Explore and Reels each work differently, and points to controls such as Your Algorithm and Not Interested. The page frames it as an Australian launch.",
+    "why": "Useful for explaining reach to clients, though UK availability is not stated.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Instagram",
+    "source": "Meta Newsroom, 9 Dec",
+    "credit": "Meta",
+    "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+    "image": "images/reeltalk.jpg"
+   },
+   {
+    "short": "YouTube excludes fully AI-generated tracks from subscription payouts",
+    "headline": "*YouTube* excludes fully AI-generated tracks from subscription payouts",
+    "what": "YouTube says it is rolling out changes to exclude tracks that are fully AI from subscription payouts, and is extending likeness detection to singing voices, per Social Media Today. The report is from 6 Dec, so this is a few days old.",
+    "why": "A big signal on AI music and creator income, with a rollout date not given.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "Social Media Today, 6 Dec",
+    "credit": "YouTube via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Thu 10 Dec",
+   "title": "The Game Awards",
+   "note": "Los Angeles show. GTA VI leads with 8 nominations, per Gematsu."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "Fury v Joshua",
+   "note": "Cardiff heavyweight fight, per BBC Sport."
+  },
+  {
+   "when": "Fri 11 Dec",
+   "title": "Littler v Kist",
+   "note": "World Darts Championship opens at Alexandra Palace, per BBC Sport."
+  },
+  {
+   "when": "Sun 13 Dec",
+   "title": "BBC Sports Personality of the Year",
+   "note": "BBC One and iPlayer from 5.45pm, per search results."
+  },
+  {
+   "when": "Next week",
+   "title": "Avengers: Doomsday",
+   "note": "In cinemas next week, per BBC News. Check the UK date with Disney UK."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "The Russos’ no-spoilers letter",
+     "idea": "A “keep it to yourself” fan pledge post ahead of release.",
+     "note": "Any Avengers content needs Disney UK approval. No plot details."
+    },
+    {
+     "from": "Instagram ReelTalk",
+     "idea": "Use the “no single algorithm” point to plan format mix across Reels and Stories.",
+     "note": "Internal planning idea only."
+    }
+   ],
+   "watch": "Check the Avengers UK release date with Disney UK before any date goes out."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "The Russos’ no-spoilers letter",
+     "idea": "A family movie-night “no spoilers” rule prompt.",
+     "note": "Keep children out of shot unless parents consent."
+    },
+    {
+     "from": "Walkers flavour vote",
+     "idea": "A “vote for the family snack” poll in the same spirit.",
+     "note": "Don’t name Walkers or the flavours."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Taskmaster tour",
+     "idea": "A “gift-wrapping task” challenge for the weekend before Christmas.",
+     "note": "Only products in stock. Don’t name Taskmaster."
+    },
+    {
+     "from": "Walkers flavour vote",
+     "idea": "A “vote for your favourite Disney gift” poll.",
+     "note": "No price claims without approval."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Walkers flavour vote",
+     "idea": "A “vote for your favourite pasta sauce” poll.",
+     "note": "Don’t name Walkers or the competition. Recipes approved by Mutti."
+    },
+    {
+     "from": "Jack Black’s live-TV slip",
+     "idea": "A “mixed up the ingredients” kitchen-blooper clip.",
+     "note": "Don’t name the person or show."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Fury v Joshua",
+     "idea": "A “fight-week recovery routine” explainer for 11 Dec.",
+     "note": "No fighter names, odds or health claims beyond the approved list."
+    },
+    {
+     "from": "YouTube AI-music rule",
+     "idea": "Keep athlete-style training content human-made and clearly labelled.",
+     "note": "Internal guidance only."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Taskmaster tour",
+     "idea": "A “sofa challenge”: how many cushions can you balance?",
+     "note": "Light, playful. Don’t name Taskmaster. Approval first."
+    },
+    {
+     "from": "Jack Black’s live-TV slip",
+     "idea": "A “when you’re caught off-guard on the sofa” joke.",
+     "note": "Any price or sale wording needs approval."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
