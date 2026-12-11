@@ -1,0 +1,193 @@
+<title>Jungle Newsroom Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: 1080x1350 slides in Jungle's Instagram carousel style (dark concrete texture, hairline top bar,
+   Poppins, Jungle green for the key words, the jungle wordmark bottom right). Story slides lead with a picture.
+   Viewer mode (default) shows one slide at a time; print mode (set by render.js) stacks them for PNG/PDF export. */
+:root{
+  --bg:#3b3936; --white:#ffffff; --soft:#dedad3; --dim:#aaa59d; --green:#7ef25c; --amber:#ffc94a; --grey:#8d8880;
+  --sans:'Poppins','Helvetica Neue',Arial,sans-serif;
+  color-scheme: dark;
+}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:#161514;color:var(--white);font-family:var(--sans)}
+a{color:inherit}
+
+.slide{position:relative;width:1080px;height:1350px;box-sizing:border-box;padding:136px 76px 150px;overflow:hidden;background:var(--bg);
+  background-image:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.06),transparent 60%),radial-gradient(ellipse at 80% 100%,rgba(0,0,0,.35),transparent 60%)}
+.slide::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='4' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.6 -.45'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.slide > *{position:relative;z-index:1}
+em{font-style:normal;color:var(--green)}
+
+.bar{position:absolute;top:52px;left:76px;right:76px;display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:2px solid rgba(255,255,255,.55);
+  font-size:21px;font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+.bar span:last-child{text-transform:none;font-weight:500}
+.mark{position:absolute;right:70px;bottom:56px;height:52px}
+.mark img{height:100%;display:block}
+.foot{position:absolute;left:76px;bottom:58px;max-width:700px;font-size:19px;line-height:1.45;color:var(--dim)}
+.foot a{color:var(--green);text-decoration:none;font-weight:600;word-break:break-all}
+
+/* cover */
+.cover{display:flex;flex-direction:column;justify-content:center}
+.cover .kick{font-size:28px;font-weight:600;color:var(--soft);margin:0 0 4px}
+.cover h1{font-size:132px;font-weight:800;line-height:.95;letter-spacing:-.04em;margin:0;color:var(--green)}
+.cover .sub{font-size:62px;font-weight:700;line-height:1.05;letter-spacing:-.03em;margin:8px 0 44px}
+.cover h3{font-size:22px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin:22px 0 10px}
+.cover ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cover li{font-size:27px;font-weight:500;line-height:1.25;color:var(--soft);padding-left:26px;position:relative}
+.cover li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:50%;background:var(--green)}
+
+/* story */
+.pic{height:500px;border-radius:30px;overflow:hidden;background:#222;margin:0 0 30px}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+.chip{font-size:19px;font-weight:600;border:2px solid rgba(255,255,255,.6);border-radius:999px;padding:4px 16px;color:var(--soft)}
+.chip.up{border-color:var(--green);color:var(--green)}
+.chip.peak{border-color:var(--amber);color:var(--amber)}
+.chip.spoil{border-color:#ff7a66;color:#ff7a66}
+.chip.down{border-color:var(--grey);color:var(--grey)}
+.story h2{font-size:56px;font-weight:700;line-height:1.08;letter-spacing:-.03em;margin:0 0 18px;text-wrap:balance}
+.story .what{font-size:25px;font-weight:400;line-height:1.5;margin:0 0 20px;color:var(--soft)}
+.why{border-left:5px solid var(--green);padding:2px 0 2px 22px}
+.why p{margin:0;font-size:24px;font-weight:500;line-height:1.45}
+.why b{color:var(--green);font-weight:700}
+
+/* watch list */
+.watch h2{font-size:84px;font-weight:800;line-height:1;letter-spacing:-.04em;margin:30px 0 44px}
+.wl{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.wl li{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:start;background:rgba(0,0,0,.25);border-radius:26px;padding:24px 28px}
+.wl .when{font-size:20px;font-weight:700;color:#1d1c1a;background:var(--green);border-radius:999px;text-align:center;padding:6px 10px;align-self:start}
+.wl .t{font-size:29px;font-weight:700;line-height:1.2;margin:0}
+.wl .n{font-size:22px;font-weight:400;line-height:1.45;margin:6px 0 0;color:var(--soft)}
+
+/* desk */
+.desk .head{display:flex;align-items:center;gap:28px;margin:12px 0 34px}
+.desk .tile{width:150px;height:150px;border-radius:28px;background:var(--white);display:grid;place-items:center;flex:none;box-shadow:inset 0 -10px 0 var(--c)}
+.desk .tile img{max-width:112px;max-height:74px;margin-bottom:8px}
+.desk h2{font-size:58px;font-weight:700;line-height:1.02;letter-spacing:-.03em;margin:0}
+.desk .who{font-size:21px;font-weight:500;color:var(--dim);margin:8px 0 0}
+.ideas{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.ideas li{background:rgba(0,0,0,.28);border-radius:26px;padding:24px 28px;border-top:6px solid var(--c)}
+.lbl{font-size:18px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:0 0 8px}
+.ideas .idea{font-size:30px;font-weight:700;line-height:1.25;margin:0}
+.ideas .note{font-size:22px;font-weight:400;line-height:1.45;margin:8px 0 0;color:var(--soft)}
+.wo{margin-top:24px;border:2px solid var(--amber);border-radius:26px;padding:22px 28px}
+.wo .lbl{color:var(--amber)}
+.wo p.t{font-size:25px;font-weight:600;line-height:1.4;margin:0}
+
+/* end */
+.end{display:flex;flex-direction:column;justify-content:center}
+.end h2{font-size:112px;font-weight:800;line-height:.98;letter-spacing:-.04em;margin:0 0 30px}
+.end p{font-size:32px;font-weight:500;line-height:1.45;margin:0 0 40px;color:var(--soft);max-width:30ch}
+.end .go{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;font-size:30px;font-weight:700;color:#1d1c1a;background:var(--green);border-radius:999px;padding:18px 36px;text-decoration:none}
+.end .url{font-size:19px;color:var(--dim);margin-top:18px;word-break:break-all}
+
+/* viewer (artifact) */
+body:not([data-mode="print"]){min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:16px;padding:20px max(16px,env(safe-area-inset-left,0px)) 24px max(16px,env(safe-area-inset-right,0px));box-sizing:border-box}
+body:not([data-mode="print"]) #deck{position:relative;width:min(540px,100%);aspect-ratio:1080/1350}
+body:not([data-mode="print"]) .slide{position:absolute;top:0;left:0;transform-origin:top left;display:none}
+body:not([data-mode="print"]) .slide.on{display:block}
+body:not([data-mode="print"]) .slide.on.cover,body:not([data-mode="print"]) .slide.on.end{display:flex}
+.nav{display:flex;align-items:center;gap:14px;font-weight:600;color:var(--soft)}
+.nav button{font:inherit;font-weight:700;color:#1d1c1a;background:var(--green);border:none;border-radius:999px;padding:10px 22px;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav button:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+body[data-mode="print"] .nav{display:none}
+body[data-mode="print"] .slide{page-break-after:always;break-after:page}
+@page{size:1080px 1350px;margin:0}
+</style>
+
+<div id="deck"></div>
+<div class="nav"><button id="prev" type="button">Back</button><span id="pos"></span><button id="next" type="button">Next</button></div>
+
+<script id="edition" type="application/json">{"edition":"Best of the week","coverTitle":"Best of the week","coverSub":"the week in *social*","dateLabel":"Friday 11 December","floorUrl":"https://newsroom-production-7727.up.railway.app/","sections":{"saw":[{"short":"Fury v Joshua: from Hearn's prediction to a chaotic news conference","headline":"*Fury v Joshua*: from Hearn's prediction to a chaotic news conference","what":"Eddie Hearn predicted a Joshua win inside six rounds on 6 Dec, per SPORTbible. By Wednesday the final news conference had descended into about 20 minutes of near-constant arguing and a coin toss, per BBC Sport. The fight is at the Principality Stadium in Cardiff tonight, on Netflix, with the main card from 23:00 UK per Al Jazeera. Ring walks are expected around 1am Saturday, which is unofficial.","why":"The week's biggest sport story kept growing, and it peaks tonight.","momentum":"Peaking","region":"UK","platform":"X, Instagram & TikTok","source":"BBC Sport, 9 Dec; SPORTbible, 6 Dec; Al Jazeera, 9 Dec","credit":"BBC Sport, SPORTbible and Al Jazeera","url":"https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o"},{"short":"Littler's Meta glasses walk-on: no PDC ruling yet","headline":"*Littler's Meta glasses* walk-on: no PDC ruling yet","what":"Luke Littler wore Oakley Meta glasses on his walk-on at an exhibition in Hull, then posted a clip on Instagram, per SPORTbible on 7 Dec. SPORTbible says PDC broadcast rules will likely ban them. We found no PDC statement, so that is SPORTbible's reading. Littler plays Christian Kist in round one tonight, from 19:00 per the PDC schedule.","why":"A wearables moment that could resurface on the Ally Pally walk-on tonight.","momentum":"Peaking","region":"UK","platform":"Instagram & TikTok","source":"SPORTbible, 7 Dec; PDC, 1 Dec","credit":"Getty Images via SPORTbible","url":"https://www.sportbible.com/darts/luke-littler-world-darts-championship-banned-473344-20261207","image":"images/littler.jpg"},{"short":"Duolingo takes a dig at Trent Alexander-Arnold","headline":"*Duolingo* takes a dig at Trent Alexander-Arnold","what":"Duolingo's social account quote-reposted its own June 2025 joke “Thanks for your 1000-day Spanish streak Trent!” with a new line: “We only taught him Spanish, not football.” SPORTbible says it came a day before Real Madrid played Arsenal.","why":"The week's cheekiest brand moment. Single source, the original post was not checked.","momentum":"Fading","region":"UK","platform":"Social (platform not named)","source":"SPORTbible, 8 Dec (single source)","credit":"Agency photo via SPORTbible","url":"https://www.sportbible.com/football/la-liga/real-madrid/trent-alexander-arnold-duolingo-unprovoked-dig-875271-20261208","image":"images/duolingo.jpg"},{"short":"Jack Black swears live on This Morning","headline":"*Jack Black* swears live on This Morning","what":"Jack Black, promoting Jumanji: Open World, mixed up Cate Blanchett and Kate Winslet, was corrected by Cat Deeley, then asked “Did I f*** it up?” on live TV, and the hosts apologised, per Metro.","why":"A classic live-TV slip that spreads as a clip. The original clip was not checked.","momentum":"Fading","region":"UK","platform":"X & TikTok","source":"Metro, 9 Dec (single source)","credit":"Agency photo via Metro","url":"https://metro.co.uk/2026/12/09/this-morning-hosts-forced-apologise-jack-black-swears-live-tv-29842999/","image":"images/jackblack.jpg"},{"short":"Taskmaster announces a live arena tour","headline":"*Taskmaster* announces a live arena tour","what":"Greg Davies and Alex Horne are going on The Taskmaster Live On Stage tour, with 12 arena shows across the UK and Ireland, then Madison Square Garden and three nights at the Hollywood Bowl, per Metro. Dates and on-sale details were not in the article.","why":"A big comedy-brand moment that will come back when tickets go on sale.","momentum":"Rising","region":"UK","platform":"Social (platform not named)","source":"Metro, 9 Dec (single source)","credit":"Agency photo via Metro","url":"https://metro.co.uk/2026/12/09/taskmaster-taking-worlds-famous-arena-huge-worldwide-tour-29841832/","image":"images/taskmaster.jpg"},{"short":"The Russos ask fans not to spoil Avengers: Doomsday","headline":"*The Russos* ask fans not to spoil Avengers: Doomsday","what":"Directors Anthony and Joe Russo posted a letter on Instagram asking fans to “keep what you see to yourself” so everyone gets the same first viewing, as with Endgame, per BBC News. Nothing about the plot is mentioned.","why":"A no-spoilers pledge moment ahead of release. The original post was not opened.","momentum":"Peaking","region":"UK","platform":"Instagram","source":"BBC News, 9 Dec","credit":"BBC News","url":"https://www.bbc.co.uk/news/articles/c3x291kjrwqpo"}],"platform":[{"short":"Pinterest Predicts 2027 names 21 trends","headline":"*Pinterest* Predicts 2027 names 21 trends","what":"Pinterest released its Predicts 2027 report with 21 trends expected to grow next year, per Social Media Today. Pinterest says it draws on more than 80 billion monthly searches and has been 90% accurate over seven years. Those are Pinterest's own claims.","why":"A ready-made trend list for planning 2027 content.","momentum":"Peaking","region":"Global","platform":"Pinterest","source":"Social Media Today, 8 Dec","credit":"Pinterest via Social Media Today","url":"https://www.socialmediatoday.com/news/pinterest-shares-2027-predictions/876755/","image":"images/pinterest.jpg"},{"short":"WhatsApp rolls out an in-chat Scam Alert","headline":"*WhatsApp* rolls out an in-chat Scam Alert","what":"WhatsApp is rolling out an optional Scam Alert that warns users in-chat when a message or contact may be a scam, per Social Media Today. It runs on the phone with an on-device model, so message content is not sent to Meta. UK availability is not stated.","why":"A trust and safety feature that matters for brands using messaging.","momentum":"Rising","region":"Global","platform":"WhatsApp","source":"Social Media Today, 8 Dec","credit":"WhatsApp via Social Media Today","url":"https://www.socialmediatoday.com/news/whatsapp-rolls-out-in-stream-scam-alerts/876765/","image":"images/whatsapp.jpg"},{"short":"YouTube excludes fully AI-generated tracks from subscription payouts","headline":"*YouTube* excludes fully AI-generated tracks from subscription payouts","what":"YouTube says it is rolling out changes to exclude tracks that are fully AI from subscription payouts, and is extending likeness detection to singing voices, per Social Media Today on 6 Dec. No rollout date was given.","why":"A big signal on AI music and creator income.","momentum":"Rising","region":"Global","platform":"YouTube","source":"Social Media Today, 6 Dec","credit":"YouTube via Social Media Today","url":"https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/"}]},"watch":[{"when":"Fri 11 Dec","title":"Fury v Joshua","note":"Cardiff, Netflix. Main card 23:00 UK per Al Jazeera. Ring walks about 1am Sat, unofficial."},{"when":"Fri 11 Dec","title":"Littler v Kist","note":"World Darts Championship opens from 19:00 at Alexandra Palace, per the PDC."},{"when":"Sun 13 Dec","title":"BBC Sports Personality of the Year","note":"BBC One and iPlayer from 5.45pm, per search results."},{"when":"Wed 16 Dec","title":"Avengers: Doomsday in UK cinemas","note":"16 Dec per Digital Spy and Epicstream reports. Confirm with Disney UK, as BBC says 18 Dec."},{"when":"Sun 20 Dec","title":"Lauren Laverne’s last Desert Island Discs","note":"Her final edition, per BBC News."}],"desks":[{"id":"disney","name":"Disney UK","short":"Disney UK","byline":"Pip · Disney UK desk","color":"#4a74c9","logo":"logos/disney.png","ideas":[{"from":"The Russos’ no-spoilers letter","idea":"A “keep it to yourself” fan pledge post ahead of release.","note":"Any Avengers content needs Disney UK approval. No plot details."},{"from":"Pinterest Predicts 2027","idea":"Plan a Pinterest-style mood board for a Disney+ title in 2027.","note":"Don’t quote Pinterest’s accuracy claims."}],"watch":"Confirm the Avengers UK release date (16 or 18 Dec) with Disney UK before any date goes out."},{"id":"family","name":"Disney Family UK","short":"Disney Family","byline":"Bo · Disney Family UK desk","color":"#a983cf","logo":"logos/disney.png","ideas":[{"from":"The Russos’ no-spoilers letter","idea":"A family movie-night “no spoilers” rule prompt.","note":"Keep children out of shot unless parents consent."},{"from":"WhatsApp Scam Alert","idea":"A short “share with grandparents” safety tip for the family group chat.","note":"Don’t claim UK availability until confirmed."}],"watch":"No box-office or ratings claims about Hexed."},{"id":"store","name":"Disney Store UK","short":"Disney Store","byline":"Lulu · Disney Store UK desk","color":"#d4567f","logo":"logos/disney-store.png","ideas":[{"from":"Taskmaster tour","idea":"A “gift-wrapping task” challenge for the last weekends before Christmas.","note":"Only products in stock. Don’t name Taskmaster."},{"from":"Pinterest Predicts 2027","idea":"A “gift ideas to save” board for the final run to Christmas.","note":"Product availability to be confirmed by the client."}],"watch":"No Marvel or Hexed content without licensing sign-off."},{"id":"muti","name":"Mutti UK","short":"Mutti","byline":"Kiki · Mutti UK desk","color":"#d8302b","logo":"logos/mutti.png","ideas":[{"from":"Jack Black’s live-TV slip","idea":"A “mixed up the ingredients” kitchen-blooper clip.","note":"Don’t name the person or show."},{"from":"Pinterest Predicts 2027","idea":"A winter pasta board for the cold weeks.","note":"Recipe approved by Mutti."}],"watch":"Don’t name celebrities, brands or retailers in client posts."},{"id":"on","name":"Optimum Nutrition UK","short":"Optimum Nutrition","byline":"Rex · Optimum Nutrition UK desk","color":"#c9962c","logo":"logos/on.png","ideas":[{"from":"Fury v Joshua","idea":"A “fight-week recovery routine” explainer for the weekend.","note":"No fighter names, odds or health claims beyond the approved list."},{"from":"Littler’s glasses walk-on","idea":"A “pre-match routine” short with no claims.","note":"Don’t name Littler, the PDC or brands."}],"watch":"No health or performance claims beyond the approved list."},{"id":"dfs","name":"DFS","short":"DFS","byline":"Dot · DFS desk","color":"#2f9c8f","logo":"logos/dfs.png","ideas":[{"from":"Taskmaster tour","idea":"A “sofa challenge”: how many cushions can you balance?","note":"Light, playful. Don’t name Taskmaster. Approval first."},{"from":"Duolingo’s cheeky post","idea":"A light, self-aware sofa joke in the same playful tone.","note":"Don’t name Duolingo or the player. Approval first."}],"watch":"Any sale or price wording needs approval first."}]}</script>
+<script>
+(function(){
+const E = JSON.parse(document.getElementById('edition').textContent || '{}');
+const deck = document.getElementById('deck');
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// *words* in headlines are set in Jungle green
+const hi = s => esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>');
+const plain = s => String(s == null ? '' : s).replace(/\*/g, '');
+const short = u => String(u || '').replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/$/, '');
+const link = u => '<a href="' + esc(u) + '">' + esc(short(u).length > 60 ? short(u).slice(0, 58) + '…' : short(u)) + '</a>';
+const MOM = {Rising:'up', Peaking:'peak', Fading:'down'};
+const edition = E.edition || 'The daily';
+const bar = (l, r) => '<div class="bar"><span>' + esc(l) + '</span><span>' + esc(r) + '</span></div>';
+const mark = '<div class="mark"><img src="logos/jungle-wordmark-white.png" alt="jungle"></div>';
+const SECTIONS = [['saw', 'Things we saw'], ['platform', 'Platform highlights']];
+const S = E.sections || {};
+const slides = [];
+
+slides.push('<section class="slide cover">' + bar(edition, 'The Jungle Newsroom · ' + (E.dateLabel || '')) +
+  '<p class="kick">The Jungle Newsroom</p><h1>' + hi(E.coverTitle || edition) + '</h1>' +
+  '<p class="sub">' + hi(E.coverSub || 'what’s moving on social') + '</p>' +
+  SECTIONS.filter(([k]) => (S[k] || []).length).map(([k, name]) => '<h3>' + name + '</h3><ol>' + S[k].map(s => '<li>' + esc(plain(s.short || s.headline)) + '</li>').join('') + '</ol>').join('') +
+  mark + '</section>');
+
+SECTIONS.forEach(([k, name]) => {
+  const list = S[k] || [];
+  list.forEach((s, i) => {
+    slides.push('<section class="slide story">' + bar(name, String(i + 1).padStart(2, '0') + ' / ' + String(list.length).padStart(2, '0') + ' · ' + (E.dateLabel || '')) +
+      (s.image ? '<div class="pic"><img src="' + esc(s.image) + '" alt=""></div>' : '') +
+      '<div class="chips">' + (s.spoiler ? '<span class="chip spoil">Spoilers</span>' : '') + '<span class="chip ' + (MOM[s.momentum] || '') + '">' + esc(s.momentum) + '</span><span class="chip">' + esc(s.region) + '</span><span class="chip">' + esc(s.platform) + '</span></div>' +
+      '<h2>' + hi(s.headline) + '</h2><p class="what">' + esc(s.what) + '</p>' +
+      '<div class="why"><p><b>Why it matters: </b>' + esc(s.why) + '</p></div>' +
+      '<div class="foot">' + esc(s.source) + (s.credit ? ' · Image: ' + esc(s.credit) : '') + (s.url ? '<br>' + link(s.url) : '') + '</div>' + mark + '</section>');
+  });
+});
+
+if ((E.watch || []).length) {
+  slides.push('<section class="slide watch">' + bar('This week', E.dateLabel || '') +
+    '<h2>Things to watch <em>this week</em></h2><ul class="wl">' +
+    E.watch.map(w => '<li><span class="when">' + esc(w.when) + '</span><div><p class="t">' + esc(w.title) + '</p>' + (w.note ? '<p class="n">' + esc(w.note) + '</p>' : '') + '</div></li>').join('') +
+    '</ul>' + mark + '</section>');
+}
+
+(E.desks || []).forEach(d => {
+  if (!(d.ideas || []).length && !d.watch) return;
+  slides.push('<section class="slide desk" style="--c:' + d.color + '">' + bar('For our clients', d.short) +
+    '<div class="head"><div class="tile">' + (d.logo ? '<img src="' + esc(d.logo) + '" alt="' + esc(d.name) + '">' : '') + '</div>' +
+    '<div><h2>' + hi(d.title || ('For *' + d.name + '*')) + '</h2><p class="who">' + esc(d.byline) + '</p></div></div>' +
+    '<ul class="ideas">' + (d.ideas || []).map(it => '<li><p class="lbl">Idea · ' + esc(it.from) + '</p><p class="idea">' + esc(it.idea) + '</p>' + (it.note ? '<p class="note">' + esc(it.note) + '</p>' : '') + '</li>').join('') + '</ul>' +
+    (d.watch ? '<div class="wo"><p class="lbl">Watch out</p><p class="t">' + esc(d.watch) + '</p></div>' : '') +
+    mark + '</section>');
+});
+
+slides.push('<section class="slide end">' + bar('The Jungle Newsroom', E.dateLabel || '') +
+  '<h2>Did we <em>miss</em> something?</h2>' +
+  '<p>Spotted something we missed? Or want more of something tomorrow? Reply under this post in #agency-hq.</p>' +
+  (E.floorUrl ? '<a class="go" href="' + esc(E.floorUrl) + '">See the newsroom island →</a><p class="url">' + esc(short(E.floorUrl)) + '</p>' : '') +
+  mark + '</section>');
+
+deck.innerHTML = slides.join('');
+const els = [...deck.querySelectorAll('.slide')];
+
+// viewer: one slide at a time, scaled to fit
+let cur = 0;
+const pos = document.getElementById('pos'), prev = document.getElementById('prev'), next = document.getElementById('next');
+function fit(){
+  if (document.body.dataset.mode === 'print') return;
+  const s = deck.clientWidth / 1080;
+  els.forEach(el => { el.style.transform = 'scale(' + s + ')'; });
+}
+function show(i){
+  cur = Math.max(0, Math.min(els.length - 1, i));
+  els.forEach((el, k) => el.classList.toggle('on', k === cur));
+  pos.textContent = (cur + 1) + ' / ' + els.length;
+  prev.disabled = cur === 0; next.disabled = cur === els.length - 1;
+}
+prev.addEventListener('click', () => show(cur - 1));
+next.addEventListener('click', () => show(cur + 1));
+document.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); });
+let sx = null;
+deck.addEventListener('pointerdown', e => { sx = e.clientX; });
+deck.addEventListener('pointerup', e => { if (sx != null && Math.abs(e.clientX - sx) > 40) show(cur + (e.clientX < sx ? 1 : -1)); sx = null; });
+window.addEventListener('resize', fit);
+fit(); show(0);
+})();
+</script>
