@@ -1,0 +1,271 @@
+{
+ "edition": "Weekend wrap-up",
+ "coverTitle": "Weekend wrap-up",
+ "coverSub": "what you might have *missed*",
+ "dateLabel": "Monday 14 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Joshua v Fury in Cardiff: a flat finale for a huge build-up",
+    "headline": "*Joshua v Fury* in Cardiff: a flat finale for a huge build-up",
+    "what": "Joshua won by majority decision at the Principality Stadium in the early hours of Saturday 12 December, in front of 74,075, per BBC Sport. BBC says the crowd turned to boos through boredom and that some left before the final round. Fury skipped the post-fight news conference, and Joshua said he does not think Fury should retire. The “boring” framing is BBC's view.",
+    "why": "The week's biggest sport story, now with the aftermath. No retirement has been confirmed.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "X, TikTok & Instagram",
+    "source": "BBC Sport, 12 Dec",
+    "credit": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo",
+    "image": "images/fury.jpg"
+   },
+   {
+    "short": "Beau Greaves wins her first World Championship match in tears",
+    "headline": "*Beau Greaves* wins her first World Championship match in tears",
+    "what": "Greaves beat James Wade 3-0 at Alexandra Palace on Saturday 12 December for her first Worlds win after two first-round exits, per BBC Sport. SPORTbible says she hit six 180s and was in tears in her Sky Sports interview. On Friday, Luke Littler began his title defence by beating Christian Kist 3-0, per BBC Sport.",
+    "why": "A feel-good darts moment that clips well. SPORTbible's claim about women's wins was left out, as BBC contradicts it.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Sky Sports, X & TikTok",
+    "source": "BBC Sport, 11-12 Dec; SPORTbible, 12 Dec",
+    "credit": "Getty Images via BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo",
+    "image": "images/greaves.jpg"
+   },
+   {
+    "short": "Austen fans split over Mrs Bennet's new speech in Netflix's Pride and Prejudice",
+    "headline": "Austen fans split over *Mrs Bennet's new speech* in Netflix's Pride and Prejudice",
+    "what": "BBC says Netflix's Pride and Prejudice “instantly split the internet” a week after release. The flashpoint is a scene not in the book where Olivia Colman's Mrs Bennet gives a monologue on “freedom” and her daughters' financial insecurity. Austen biographer Paula Byrne calls it “wrong, wrong, wrong”, while others say it adds depth.",
+    "why": "A literary-fandom row with a famous cast. “Split the internet” is BBC's wording and social volume was not measured.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "X & TikTok",
+    "source": "BBC News, 13 Dec (single source)",
+    "credit": "Netflix via BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo",
+    "image": "images/prideprejudice.jpg"
+   },
+   {
+    "short": "A last-minute change at the Strictly semi-final",
+    "headline": "A *last-minute change* at the Strictly semi-final",
+    "what": "BBC News reports that, per her agent, a celebrity suffered a suspected broken rib at Saturday's dress rehearsal and withdrew on medical advice before the live show, and the show's accounts posted a statement. Metro says the semi-final went on to a further elimination.",
+    "why": "A big talking point for Strictly fans. Spoiler: the outcome is in this card's body.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "BBC One & Instagram",
+    "source": "BBC News, 13 Dec",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o",
+    "spoiler": true
+   },
+   {
+    "short": "Last Christmas retakes No.1 before the Christmas race starts",
+    "headline": "*Last Christmas* retakes No.1 before the Christmas race starts",
+    "what": "The Official Singles Chart published on 11 December has Wham!'s Last Christmas at No.1, Ashe's Stop The Wedding at No.2 and Mariah Carey at No.3, per the Official Charts Company. The Christmas number one race runs from 18 to 24 December, with the winner revealed on 25 December.",
+    "why": "The festive chart battle is about to start. This is a chart, not the final result.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Spotify & TikTok",
+    "source": "Official Charts, 11 Dec (single source)",
+    "credit": "Official Charts Company",
+    "url": "https://www.officialcharts.com/charts/singles-chart/20261211/"
+   },
+   {
+    "short": "Robert Downey Jr breaks Kai Cenat's stream before Doomsday lands",
+    "headline": "*Robert Downey Jr* breaks Kai Cenat's stream before Doomsday lands",
+    "what": "LADbible says the Avengers: Doomsday cast joined Kai Cenat's Twitch stream on Saturday 12 December with about half a million viewers, and it ended after Downey Jr began bashing his keyboard. The viewer figure is LADbible's.",
+    "why": "Doomsday-week buzz from a US creator, with UK opening on 16 December. Single source, no plot content.",
+    "momentum": "Rising",
+    "region": "US & UK",
+    "platform": "Twitch",
+    "source": "LADbible, 13 Dec (single source)",
+    "credit": "Stream screenshot via LADbible",
+    "url": "https://www.ladbible.com/entertainment/celebrity/avengers-doomsday-livestream-kai-cenat-robert-downey-jr-keyboard-999785-20261213",
+    "image": "images/kaicenat.jpg"
+   }
+  ],
+  "platform": [
+   {
+    "short": "YouTube adds GIFs to comments on mobile",
+    "headline": "*YouTube* adds GIFs to comments on mobile",
+    "what": "YouTube users can now add GIFs to comments in the mobile app, per Social Media Today. The report also notes a built-in camera and teleprompter in YouTube Create and a test of “5-minute levels” in livestreams. The GIF feature was announced in September and has been rolling out since.",
+    "why": "A small but visible comment-section upgrade. The news is the mobile rollout.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "Social Media Today, 13 Dec",
+    "credit": "YouTube via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
+    "image": "images/youtubegif.jpg"
+   },
+   {
+    "short": "TikTok publishes its Next 2027 trend report",
+    "headline": "*TikTok* publishes its Next 2027 trend report",
+    "what": "Social Media Today says the 23-page TikTok Next 2027 report sets out nine cultural shifts and shows brands how to use them. TikTok says an estimated 54 million people bought a product after watching a TikTok in 2026. That figure is TikTok's own claim, passed on by SMT.",
+    "why": "A planning document for brands. The report came out before the weekend, and we did not open TikTok's original.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "TikTok",
+    "source": "Social Media Today, 13 Dec",
+    "credit": "TikTok via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/",
+    "image": "images/tiktoktrends.jpg"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Tue 15 Dec",
+   "title": "Dune: Part Three previews",
+   "note": "In UK cinemas, per Empire."
+  },
+  {
+   "when": "Wed 16 Dec",
+   "title": "Avengers: Doomsday opens in the UK",
+   "note": "16 Dec, per Empire and NME, who say Disney confirmed it. BBC’s 18 Dec is the global date."
+  },
+  {
+   "when": "Thu 17 Dec",
+   "title": "Tube strikes",
+   "note": "Two 24-hour RMT strikes, 17-18 Dec and 19-20 Dec, per Metro."
+  },
+  {
+   "when": "Fri 18 Dec",
+   "title": "Christmas number one race opens",
+   "note": "Runs 18-24 Dec, winner on 25 Dec, per Official Charts."
+  },
+  {
+   "when": "Sun 20 Dec",
+   "title": "Lauren Laverne’s last Desert Island Discs",
+   "note": "Her final edition, per BBC News."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Avengers: Doomsday opens 16 Dec",
+     "idea": "A “no spoilers, see you in cinemas” countdown post.",
+     "note": "Any Marvel content needs Disney UK approval. No plot details."
+    },
+    {
+     "from": "Kai Cenat’s Doomsday stream",
+     "idea": "A “fan reaction” format ahead of opening day.",
+     "note": "Don’t quote RDJ or the viewer figure. Approval first."
+    }
+   ],
+   "watch": "Use 16 Dec for the UK opening, but confirm with Disney UK before any date goes out."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Christmas number one race",
+     "idea": "A “family Christmas playlist” vote for 18 Dec.",
+     "note": "Don’t name the songs or chart positions."
+    },
+    {
+     "from": "YouTube GIFs in comments",
+     "idea": "Plan a festive GIF reply set for community posts.",
+     "note": "Keep children out of shot unless parents consent."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Avengers: Doomsday opens 16 Dec",
+     "idea": "A “opening-week gift guide” for fans.",
+     "note": "Marvel products need licensing sign-off. Only in-stock items."
+    },
+    {
+     "from": "TikTok Next 2027",
+     "idea": "Test a “gift haul” format in the last week before Christmas.",
+     "note": "No price claims without approval."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Christmas number one race",
+     "idea": "A “Christmas playlist and pasta night” post.",
+     "note": "Don’t name artists or songs. Recipe approved by Mutti."
+    },
+    {
+     "from": "Tube strikes",
+     "idea": "A “work-from-home lunch” quick-pasta idea for strike days.",
+     "note": "Don’t reference the strikes or TfL directly."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Darts and boxing weekend",
+     "idea": "A “big-night recovery routine” explainer.",
+     "note": "No athlete names, odds or health claims beyond the approved list."
+    },
+    {
+     "from": "TikTok Next 2027",
+     "idea": "Plan January “new routine” content around the trend report.",
+     "note": "Internal planning only."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Tube strikes",
+     "idea": "A “stay-in sofa day” idea for 17-20 Dec.",
+     "note": "Don’t reference the strikes. Any sale or price wording needs approval."
+    },
+    {
+     "from": "Netflix period-drama row",
+     "idea": "A “sofa binge” post with a light, non-spoiler hook.",
+     "note": "Don’t name the show or cast."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
