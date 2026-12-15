@@ -1,0 +1,268 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Tuesday 15 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Bold Bean Co's leaked “free beans” code sends shoppers piling in",
+    "headline": "*Bold Bean Co's* leaked “free beans” code sends shoppers piling in",
+    "what": "Bold Bean Co sent thank-you gifts with a handwritten note carrying a discount code to send someone beans free this Christmas, per Metro. A photo of a note went viral within an hour, and founder Amelia Christie-Miller says the brand nearly lost £50,000. One shopper tried to order £3,078 of products. Those figures are the founder's claims.",
+    "why": "A small brand's TikTok moment that got out of hand. Single source, the original TikTok was not opened.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "TikTok",
+    "source": "Metro, 14 Dec (single source)",
+    "credit": "Bold Bean Co via Metro",
+    "url": "https://metro.co.uk/2026/12/14/absolute-chaos-thousands-shoppers-discover-loophole-claim-free-beans-29848805/",
+    "image": "images/bold-bean-co-free-beans-code.jpg"
+   },
+   {
+    "short": "Influencer boxer's wig punched off mid-fight in Bolton",
+    "headline": "Influencer boxer's *wig punched off* mid-fight in Bolton",
+    "what": "Tommy “Naughty Boy” Lee's toupee flew off in the final seconds of round three against Shae Navarro at a prize-fighter final at The Hideout Arena in Bolton on Saturday, per Metro. Lee then posted a barber's-chair video joking “this one is not going to come off is it?”. Metro does not name the platform.",
+    "why": "A funny clip that spreads easily. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Social video (platform not named)",
+    "source": "Metro, 14 Dec (single source)",
+    "credit": "Metro",
+    "url": "https://metro.co.uk/2026/12/14/influencer-boxer-wig-punched-off-fight-29848782/"
+   },
+   {
+    "short": "Lost Henry VIII portrait rediscovered after a social post",
+    "headline": "Lost *Henry VIII portrait* rediscovered after a social post",
+    "what": "The “Sheldon Master” portrait was thought to be an 18th-century copy in Warwickshire County Council's collection, per BBC News. Art historian Dr Adam Busiakiewicz authenticated it as the lost 16th-century original, and it is now at Market Hall Museum in Warwick. BBC says it was “re-discovered after a post on social media” but does not name the platform.",
+    "why": "A history-meets-social story with wide appeal. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Social (platform not named)",
+    "source": "BBC News, 14 Dec (single source)",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwd018y104r8o",
+    "image": "images/henry-viii-lost-portrait-warwick.jpg"
+   },
+   {
+    "short": "Gary Anderson on darts pundits: “they know nothing about nothing”",
+    "headline": "*Gary Anderson* on darts pundits: “they know nothing about nothing”",
+    "what": "After a 3-0 first-round win at the World Championship, Anderson told Sky's Jenna Brooks that pundits “know absolutely c--p”, per SPORTbible. Mark Webster responds in the piece, and it is unclear who Anderson meant.",
+    "why": "A blunt post-match quote that darts fans will clip. Single source.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Sky Sports & X",
+    "source": "SPORTbible, 14 Dec (single source)",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/darts/gary-anderson-world-darts-championship-sky-pundits-interview-866902-20261214"
+   },
+   {
+    "short": "Michael Palin on the Cleese-Idle feud: “we seem to have lost our sense of humour”",
+    "headline": "*Michael Palin* on the Cleese-Idle feud: “we seem to have lost our sense of humour”",
+    "what": "Palin told Radio 4's Broadcasting House he is “not sure truce is possible” and has “no animus against any of the Pythons”, per BBC News. Cleese had said “we always loathed and despised each other”, and Idle told a podcast it was “not nice”.",
+    "why": "A comedy-fan talking point that keeps growing. Single source and a few days old.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Radio 4 & podcasts",
+    "source": "BBC News, 13 Dec (single source)",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo",
+    "image": "images/palin-python-feud.jpg"
+   }
+  ],
+  "platform": [
+   {
+    "short": "TikTok on Disney+ launches with Avengers: Doomsday creator content",
+    "headline": "*TikTok on Disney+* launches with Avengers: Doomsday creator content",
+    "what": "TikTok says that from later this week, curated fan-made videos from eligible creators will sit on both TikTok and Verts in the Disney+ mobile app, starting with Marvel Studios' Avengers: Doomsday content. Select creators will be invited to the Disney Creator Ambassador Program “in the coming weeks”.",
+    "why": "A direct Disney and TikTok tie-in that lands as Doomsday opens in the UK.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "TikTok",
+    "source": "TikTok Newsroom, 14 Dec",
+    "credit": "TikTok",
+    "url": "https://newsroom.tiktok.com/tiktok-on-disney-launches-with-creator-content-inspired-by-marvel-studios-avengers-doomsday?lang=en"
+   },
+   {
+    "short": "Threads adds folders for saved posts",
+    "headline": "*Threads* adds folders for saved posts",
+    "what": "Threads users can tap save on a post and choose “add to folder” to create and name folders, on both web and mobile, per Social Media Today. SMT links the Threads announcement, which we did not open.",
+    "why": "A small tool that helps people organise saved ideas.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Threads",
+    "source": "Social Media Today, 14 Dec",
+    "credit": "Threads via Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/",
+    "image": "images/threads-saved-folders.jpg"
+   },
+   {
+    "short": "Meta says Instagram, Facebook and WhatsApp access problems are fixed",
+    "headline": "*Meta* says Instagram, Facebook and WhatsApp access problems are fixed",
+    "what": "Meta said an issue that left tens of thousands of users struggling to access Instagram, Facebook and WhatsApp has been fixed, per the Guardian. More than 40,000 users reported Instagram problems in the early hours of Monday, according to Downdetector. The cause is not stated.",
+    "why": "A reminder to check scheduled posts after an outage. Only the Guardian's summary line was read.",
+    "momentum": "Fading",
+    "region": "Global",
+    "platform": "Instagram, Facebook & WhatsApp",
+    "source": "The Guardian, 14 Dec (single source)",
+    "credit": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Wed 16 Dec",
+   "title": "Avengers: Doomsday opens in the UK",
+   "note": "16 Dec per Empire and NME. Disney’s UK page may still list 18 Dec, so confirm."
+  },
+  {
+   "when": "Thu 17 Dec",
+   "title": "Tube driver strikes",
+   "note": "RMT, 17-18 Dec and 19-20 Dec, per Time Out."
+  },
+  {
+   "when": "Fri 18 Dec",
+   "title": "Christmas number one race opens",
+   "note": "Runs 18-24 Dec, winner on 25 Dec, per PinkNews."
+  },
+  {
+   "when": "Sat 19 Dec",
+   "title": "Strictly final",
+   "note": "BBC One at 18:30 on Saturday. The date is inferred from the BBC page."
+  },
+  {
+   "when": "Sun 20 Dec",
+   "title": "Lauren Laverne’s last Desert Island Discs",
+   "note": "Her final edition, per BBC News."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "TikTok on Disney+",
+     "idea": "A creator brief for Doomsday opening day, aimed at the ambassador programme.",
+     "note": "Needs Disney UK approval. No plot details and no spoilers."
+    },
+    {
+     "from": "Avengers: Doomsday opens 16 Dec",
+     "idea": "A “no spoilers, see you in cinemas” post on opening day.",
+     "note": "Confirm the UK date (16 Dec) with Disney UK first."
+    }
+   ],
+   "watch": "Confirm the Avengers UK date with Disney UK, as sources split between 16 and 18 Dec."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Threads saved folders",
+     "idea": "A “save for later” family Christmas ideas list.",
+     "note": "Keep children out of shot unless parents consent."
+    },
+    {
+     "from": "Lost Henry VIII portrait",
+     "idea": "A family “spot the history in your home” prompt.",
+     "note": "Light, educational tone. No claims."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Bold Bean Co’s handwritten note",
+     "idea": "A handwritten “merry Christmas” note idea for gift orders.",
+     "note": "Don’t name the brand or offer discount codes. Client approval first."
+    },
+    {
+     "from": "TikTok on Disney+",
+     "idea": "A “gifts for the Marvel fan” guide.",
+     "note": "Marvel items need licensing sign-off. Only in-stock items."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Bold Bean Co’s viral note",
+     "idea": "A “store-cupboard gift” idea with a handwritten note.",
+     "note": "Don’t name the brand or run a code giveaway. Approval first."
+    },
+    {
+     "from": "Threads saved folders",
+     "idea": "A saved-recipe folder idea for winter dinners.",
+     "note": "Recipe approved by Mutti."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Darts pundit quote",
+     "idea": "A “block out the noise” pre-training routine short.",
+     "note": "Don’t name players, pundits or Sky. No performance claims."
+    },
+    {
+     "from": "Meta outage fixed",
+     "idea": "A “phone-free workout” reminder for the week.",
+     "note": "Light tone. No health claims beyond the approved list."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Meta outage fixed",
+     "idea": "“When the apps go down, the sofa still works” light post.",
+     "note": "Keep it a joke, no claims. Approval first."
+    },
+    {
+     "from": "Tube strikes 17-20 Dec",
+     "idea": "A cosy “stay-in sofa day” idea.",
+     "note": "Don’t reference the strikes. Any sale or price wording needs approval."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
