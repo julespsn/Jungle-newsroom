@@ -1,0 +1,268 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Wednesday 16 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Avengers: Doomsday opens in UK cinemas as critics weigh in",
+    "headline": "*Avengers: Doomsday* opens in UK cinemas as critics weigh in",
+    "what": "BBC News says critics gave a “stinging assessment” of the film, with the Independent giving it one star and the Guardian and the Times two out of five each. BBC says Forbes estimated about $500m in advance global ticket sales and that it could reach nearly $1bn in opening week. That is Forbes' estimate, not a studio figure.",
+    "why": "The week's biggest film moment, with reviews likely to drive fan debate. No plot details.",
+    "momentum": "Peaking",
+    "region": "UK & Global",
+    "platform": "X, TikTok & Instagram",
+    "source": "BBC News, 16 Dec",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
+    "image": "images/bbc-avengers-doomsday-reviews.jpg"
+   },
+   {
+    "short": "Clare Balding named new Desert Island Discs presenter",
+    "headline": "*Clare Balding* named new Desert Island Discs presenter",
+    "what": "BBC says Balding, 55, takes over in January after Lauren Laverne announced she was stepping down after eight years. Balding is leaving Radio 4's Ramblings after 26 years. Laverne's final episode, with Sigourney Weaver, airs on Sunday 20 December on Radio 4 and Sounds.",
+    "why": "A big radio moment with plenty of fan reaction. We did not check social volume.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Radio 4 & Sounds",
+    "source": "BBC News, 15 Dec",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo",
+    "image": "images/bbc-clare-balding-desert-island-discs.jpg"
+   },
+   {
+    "short": "Joe McElderry laughs off an “unrecognisable” headline with a mirror selfie",
+    "headline": "*Joe McElderry* laughs off an “unrecognisable” headline with a mirror selfie",
+    "what": "LADbible says the singer posted a screenshot of an “unrecognisable” headline on Instagram alongside a shirtless mirror selfie, captioned “swipe just incase you don't realise it's me”. He was promoting his new song “Phantom of the Discotheque”. We did not view the post itself.",
+    "why": "A good-humoured reply to a headline, shared widely. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Instagram",
+    "source": "LADbible, 15 Dec (single source)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/entertainment/tv/joe-mcelderry-responds-looking-unrecognisable-x-factor-699605-20261215"
+   },
+   {
+    "short": "The King joins a silent disco to tackle Christmas loneliness",
+    "headline": "*The King* joins a silent disco to tackle Christmas loneliness",
+    "what": "Age UK demonstrated a silent disco at a Windsor Castle reception attended by the King and Queen on Tuesday, per BBC News. The King's message called for a “hand of friendship” and said almost a quarter of UK adults report feeling lonely.",
+    "why": "A warm, shareable Christmas story. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Facebook & X",
+    "source": "BBC News, 15 Dec (single source)",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo",
+    "image": "images/bbc-windsor-silent-disco.jpg"
+   },
+   {
+    "short": "Meryl Streep's Aslan voice divides Narnia fans",
+    "headline": "*Meryl Streep's* Aslan voice divides Narnia fans",
+    "what": "UNILAD says Streep's voice for Aslan in Greta Gerwig's Netflix film Narnia: The Magician's Nephew has been revealed, and reactions on X are split, from “warm, a little scary, instantly iconic” to “might be the worst voice acting I've ever heard”. We did not find the original clip.",
+    "why": "A fandom split with a big name attached. Single source and not UK-first.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "X",
+    "source": "UNILAD, 15 Dec (single source)",
+    "credit": "Netflix via UNILAD",
+    "url": "https://www.unilad.com/film-and-tv/netflix/meryl-streep-voice-narnia-reaction-758978-20261215",
+    "image": "images/unilad-narnia-aslan-streep.jpg"
+   }
+  ],
+  "platform": [
+   {
+    "short": "Bluesky tests an edit button",
+    "headline": "*Bluesky* tests an edit button",
+    "what": "The Verge says the beta feature gives users five minutes after posting to edit text, and alt text can be edited but images and video cannot. Edit history is public, an “Edited” label appears, and quote posts show “Post was edited after being quoted”. It is a beta feature.",
+    "why": "A long-requested feature for a growing platform.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Bluesky",
+    "source": "The Verge, 15 Dec",
+    "credit": "The Verge",
+    "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
+   },
+   {
+    "short": "LinkedIn adds Plus and Pro Premium Company Page plans",
+    "headline": "*LinkedIn* adds Plus and Pro Premium Company Page plans",
+    "what": "LinkedIn says the plans add a “Meet the Leaders” section on Company Pages, leader-post insights and more analytics. Per Social Media Today, the Pro plan adds custom call-to-action buttons and monthly follower invites are capped at 300, 1,000 and 2,000 across Essentials, Plus and Pro. UK availability and pricing are not stated.",
+    "why": "A paid tier for brand pages that agencies should know about.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "LinkedIn",
+    "source": "LinkedIn Pressroom, 15 Dec",
+    "credit": "LinkedIn",
+    "url": "https://news.linkedin.com/2026/your-leaders-are-part-of-your-brand-now-you-can-measure-their-impact-with-the-expansion-of-premium-company-page"
+   },
+   {
+    "short": "Snapchat's 2026 Recap: calls and Spotlight up",
+    "headline": "*Snapchat's* 2026 Recap: calls and Spotlight up",
+    "what": "Snap says total call minutes grew by more than 36% globally and there were over 7.7bn video calls, with Spotlight video posts up 66%, and personalised Recap videos launched on 15 December. These are Snap's own global figures, not UK.",
+    "why": "A usage snapshot that shows where Snapchat attention is growing.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Snapchat",
+    "source": "Snap Newsroom, 15 Dec",
+    "credit": "Snap",
+    "url": "https://newsroom.snap.com/2026-snap-recap"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Wed 16 Dec",
+   "title": "Avengers: Doomsday in UK cinemas",
+   "note": "Opens today in the UK per NME (Disney confirmed to Digital Spy). Confirm on a cinema page."
+  },
+  {
+   "when": "Fri 18 Dec",
+   "title": "Christmas number one race opens",
+   "note": "Runs to 23:59 on 24 Dec, winner on 25 Dec, per a secondary source."
+  },
+  {
+   "when": "Fri 18 Dec",
+   "title": "Royal Mail last posting, 2nd Class",
+   "note": "Per press reports. Check royalmail.com before using."
+  },
+  {
+   "when": "Sat 19 Dec",
+   "title": "Strictly final",
+   "note": "BBC One at 18:30, per the BBC programme page."
+  },
+  {
+   "when": "Sun 20 Dec",
+   "title": "Laverne’s last Desert Island Discs",
+   "note": "Final episode with Sigourney Weaver, per BBC News."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Avengers: Doomsday opens today",
+     "idea": "An “opening day, what’s your seat?” fan prompt.",
+     "note": "Don’t quote reviews, box-office or plot. Disney UK approval first."
+    },
+    {
+     "from": "Snapchat 2026 Recap",
+     "idea": "Test a Snap Recap-style “your year in Disney” format.",
+     "note": "Internal idea. Needs approval and cleared assets."
+    }
+   ],
+   "watch": "Critic reviews of Doomsday are mixed per BBC. Don’t react to them in client posts."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Silent disco for loneliness",
+     "idea": "A “living-room silent disco” family Christmas prompt.",
+     "note": "Keep children out of shot unless parents consent."
+    },
+    {
+     "from": "Clare Balding on Desert Island Discs",
+     "idea": "A “three family Christmas songs” prompt.",
+     "note": "Don’t name the show or presenter."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Royal Mail last posting dates",
+     "idea": "A “last orders before Christmas” reminder post.",
+     "note": "Use the client’s own delivery dates, not Royal Mail’s. Approval first."
+    },
+    {
+     "from": "Avengers: Doomsday opens today",
+     "idea": "A “gifts for the Marvel fan” guide.",
+     "note": "Marvel items need licensing sign-off. Only in-stock items."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Desert Island Discs presenter change",
+     "idea": "A “three dishes on a desert island” pasta prompt.",
+     "note": "Don’t name the show or presenter. Recipe approved by Mutti."
+    },
+    {
+     "from": "Silent disco",
+     "idea": "A “cook and dance” Christmas kitchen playlist idea.",
+     "note": "Light, festive. No claims."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Snapchat 2026 Recap",
+     "idea": "A “your 2026 training year” recap format.",
+     "note": "No performance claims or numbers. Approved wording only."
+    },
+    {
+     "from": "Silent disco",
+     "idea": "A “headphones-on” workout playlist idea.",
+     "note": "Don’t reference the King or Age UK."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Joe McElderry’s selfie reply",
+     "idea": "A “unrecognisable after Christmas tidy-up” sofa before-and-after.",
+     "note": "Don’t name the singer. Any sale or price wording needs approval."
+    },
+    {
+     "from": "Narnia Aslan voice debate",
+     "idea": "A playful “do you like the new look?” sofa poll.",
+     "note": "Don’t name the film or cast."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
