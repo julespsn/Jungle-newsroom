@@ -1,0 +1,280 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Thursday 17 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Banksy confirms the smiley balloon mural in Newport",
+    "headline": "*Banksy* confirms the smiley balloon mural in Newport",
+    "what": "Banksy confirmed on Instagram, captioned “The office party”, that he made a mural on the side of a Newport phone shop showing a yellow smiley balloon caught in telegraph poles, per BBC News. It was first spotted on 20 November, and the shop co-owner says people have come from Bristol and Swansea to photograph it.",
+    "why": "A Banksy confirmation always travels. Wales-first, and a single source.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Instagram",
+    "source": "BBC News, 16 Dec (single source)",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo"
+   },
+   {
+    "short": "Villeneuve: Pattinson will be “a rock star James Bond”",
+    "headline": "*Villeneuve*: Pattinson will be “a rock star James Bond”",
+    "what": "Bond director Denis Villeneuve told the BBC he chose Robert Pattinson partly for his “extraordinary ability to bring humour and unexpected moments with lines”. Pattinson says being cast “doesn't feel real yet”. The 26th Bond film is written by Steven Knight, per BBC News.",
+    "why": "Bond casting talk keeps rolling. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Social (platform not named)",
+    "source": "BBC News, 17 Dec (single source)",
+    "credit": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo"
+   },
+   {
+    "short": "Line of Duty returns for a final series in 2027",
+    "headline": "*Line of Duty* returns for a final series in 2027",
+    "what": "Jed Mercurio confirmed the six-episode series is the last, per BBC News. Vicky McClure, Adrian Dunbar and Martin Compston return, Robert Carlyle joins, and a teaser reads “The Final Fight”. The release date is only given as “the new year”.",
+    "why": "A big TV-fandom announcement from two days ago. The image is an earlier series promo.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "YouTube & X",
+    "source": "BBC News, 15 Dec (single source)",
+    "credit": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo",
+    "image": "images/line-of-duty-final-series.jpg"
+   },
+   {
+    "short": "Hull's players celebrate in Jamie O'Hara masks after beating Spurs",
+    "headline": "*Hull's players* celebrate in Jamie O'Hara masks after beating Spurs",
+    "what": "Oli McBurnie and Matt Crooks wore masks of pundit Jamie O'Hara to celebrate goals in Hull's 2-0 win over Tottenham on Monday night, and the footage went viral, per SPORTbible. McBurnie says Jason Cundy supplied the masks. The page does not say how widely the clip spread.",
+    "why": "A playful football moment that clips well. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "X & TikTok",
+    "source": "SPORTbible, 15 Dec (single source)",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/oli-mcburnie-jamie-ohara-mask-hull-city-spurs-jason-cundy-750561-20261215",
+    "image": "images/hull-ohara-masks-spurs.jpg"
+   },
+   {
+    "short": "Visitors slam two UK Christmas attractions for not matching their adverts",
+    "headline": "Visitors slam *two UK Christmas attractions* for not matching their adverts",
+    "what": "LADbible says visitors to Elf Kingdom in Warwickshire complain its adverts look AI-made and do not match the site, with one reviewer saying he paid almost £200 for a family of four. It also reports queue complaints at Santa's Polar Kingdom in Harrogate, where the venue apologised and blamed a traffic accident. Metro ran a related piece. These are visitors' opinions.",
+    "why": "Festive-experience letdowns are a recurring social story.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Facebook & TikTok",
+    "source": "LADbible and Metro, 16 Dec",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/news/uk-news/ai-adverts-uk-elf-kingdom-christmas-586141-20261216",
+    "image": "images/elf-kingdom-warwickshire-ai-ads.jpg"
+   },
+   {
+    "short": "Netflix shares a first look at Harlan Coben's The Woods",
+    "headline": "Netflix shares a first look at *Harlan Coben's The Woods*",
+    "what": "Netflix shared a first look on X at the eight-part thriller starring Tom Bateman and Michelle Keegan, with Mandeep Dhillon, James Buckley, Pearce Quigley and Tom Allen, per LADbible. LADbible says it is the 13th Coben-Netflix adaptation. No release date is given.",
+    "why": "A big British casting list for a Netflix drama. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "X",
+    "source": "LADbible, 16 Dec (single source)",
+    "credit": "Netflix via LADbible",
+    "url": "https://www.ladbible.com/entertainment/netflix/harlan-coben-the-woods-first-look-netflix-976801-20261216",
+    "image": "images/harlan-coben-the-woods-netflix.jpg"
+   }
+  ],
+  "platform": [
+   {
+    "short": "Meta launches Muse Image 2 and Muse Video 2",
+    "headline": "*Meta* launches Muse Image 2 and Muse Video 2",
+    "what": "Meta says Muse Video 2 generates clips of up to 30 seconds with synced audio and can extend clips, and Muse Image 2 improves image generation and editing. Both appear in Muse, Meta AI, Instagram, Edits and WhatsApp, and power creative tools in Meta's ad products. The page does not give UK availability or timing per app.",
+    "why": "More AI creative tools inside the apps brands already use. Check availability before promising it.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Instagram, WhatsApp & Meta AI",
+    "source": "Meta Newsroom, 16 Dec",
+    "credit": "Meta",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   },
+   {
+    "short": "YouTube shares 2026 TV stats and new TV features",
+    "headline": "*YouTube* shares 2026 TV stats and new TV features",
+    "what": "YouTube says viewers watched more than 900m hours of podcasts on TVs in October 2026 and more than 2bn hours of Shorts a month on TV. Image posts can now be viewed on TVs this week, and voice comments let people speak into the TV remote. These are YouTube's own global figures.",
+    "why": "More viewing is moving to the living-room screen.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "YouTube Blog, 15 Dec",
+    "credit": "YouTube",
+    "url": "https://blog.youtube/news-and-events/best-youtube-on-tv-2026/"
+   },
+   {
+    "short": "TikTok reportedly tests an AI advertiser assistant called Promi",
+    "headline": "*TikTok* reportedly tests an AI advertiser assistant called Promi",
+    "what": "Social Media Today reports TikTok is rolling out Promi, an AI agent in the Promote section that answers advertisers' questions on goals, budgets and performance. The sighting comes from app researcher Jonah Manzano's images, and TikTok has not announced it.",
+    "why": "An early sighting only, so treat it as unconfirmed.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "TikTok",
+    "source": "Social Media Today, 15 Dec (single source)",
+    "credit": "Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Fri 18 Dec",
+   "title": "Christmas number one race opens",
+   "note": "Runs to 23:59 on 24 Dec. Winner on 25 Dec on Radio 1, per Official Charts."
+  },
+  {
+   "when": "Fri 18 Dec",
+   "title": "Royal Mail last posting, 2nd Class",
+   "note": "1st Class on Mon 21 Dec, per press reports quoting Royal Mail."
+  },
+  {
+   "when": "Sat 19 Dec",
+   "title": "Strictly final",
+   "note": "BBC One at 18:45, per the BBC programme page."
+  },
+  {
+   "when": "Sun 20 Dec",
+   "title": "Laverne’s last Desert Island Discs",
+   "note": "Final episode with Sigourney Weaver, per BBC News."
+  },
+  {
+   "when": "Sun 20 Dec",
+   "title": "TransPennine Express strike",
+   "note": "RMT conductors, North only. Check again on the morning."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Meta Muse Video 2",
+     "idea": "Test a short Muse Video 2 teaser for a Disney+ title.",
+     "note": "AI use and assets need Disney UK approval first."
+    },
+    {
+     "from": "Line of Duty’s final series",
+     "idea": "A “final series countdown” fan-nostalgia post for a Disney+ show.",
+     "note": "Don’t name the BBC show. Approval first."
+    }
+   ],
+   "watch": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Hull’s mask celebration",
+     "idea": "A “family celebration mask” craft idea for the holidays.",
+     "note": "Keep children out of shot unless parents consent."
+    },
+    {
+     "from": "Christmas attraction letdowns",
+     "idea": "A “best free festive day out at home” post.",
+     "note": "Don’t name the venues."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Royal Mail last posting dates",
+     "idea": "A “last delivery dates” reminder for gifts.",
+     "note": "Use the client’s own delivery dates. Approval first."
+    },
+    {
+     "from": "Visitors slam Christmas attractions",
+     "idea": "A “what you see is what you get” product-photo post.",
+     "note": "No venue names. Only in-stock items."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Banksy’s office party mural",
+     "idea": "A “office party lunch” quick pasta idea.",
+     "note": "Don’t name Banksy. Recipe approved by Mutti."
+    },
+    {
+     "from": "Christmas number one race",
+     "idea": "A “Christmas playlist and pasta night” post.",
+     "note": "Don’t name songs or artists."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "YouTube TV stats",
+     "idea": "Plan living-room workout content for the holidays.",
+     "note": "No performance claims. Approved wording only."
+    },
+    {
+     "from": "Hull’s mask celebration",
+     "idea": "A “post-session celebration” short.",
+     "note": "Don’t name players or clubs."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Netflix’s The Woods first look",
+     "idea": "A “binge-watch sofa” post for the holidays.",
+     "note": "Don’t name the show or cast. Approval first."
+    },
+    {
+     "from": "Visitors slam Christmas attractions",
+     "idea": "“The cosiest Christmas is at home” light post.",
+     "note": "Don’t name venues. Any sale or price wording needs approval."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
