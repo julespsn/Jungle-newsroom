@@ -1,0 +1,268 @@
+{
+ "edition": "Weekend wrap-up",
+ "coverTitle": "Weekend wrap-up",
+ "coverSub": "what you might have *missed*",
+ "dateLabel": "Monday 21 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Last Christmas tops the Christmas number one First Look",
+    "headline": "*Last Christmas* tops the Christmas number one First Look",
+    "what": "Official Charts says Wham!'s Last Christmas is No.1 on the First Look chart, 48 hours into the race, ahead of Elton John & CMAT's Step Into Christmas, the reigning official No.1. Staying Relevant's charity single Christmassy is a new entry at No.3. Sales and streams count until 11.59pm on Thu 24 Dec and the winner is revealed on Radio 1 on Christmas Day. A First Look is a preliminary chart.",
+    "why": "The race is the big music conversation of the week. Corroborated by a second outlet, ATV Today.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "TikTok & YouTube",
+    "source": "Official Charts, 20 Dec",
+    "credit": "Official Charts",
+    "url": "https://www.officialcharts.com/chart-news/sam-thompson-pete-wicks-florrie-bark-christmassy-wham-last-christmas-number-1/"
+   },
+   {
+    "short": "The Strictly final leaves viewers arguing over the scoring",
+    "headline": "The *Strictly* final leaves viewers arguing over the scoring",
+    "what": "The Strictly Come Dancing final aired on BBC One on Saturday and PinkNews reports fans spent the night arguing over the judges' scores. Spoiler warning: the detail behind the row gives away the result, so it is not written out here.",
+    "why": "Still the loudest TV conversation of the weekend. Single source (PinkNews).",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "X & Instagram",
+    "source": "PinkNews, 19 Dec (single source)",
+    "credit": "PinkNews",
+    "url": "https://www.thepinknews.com/2026/12/19/strictly-final-scores-2026/",
+    "spoiler": true
+   },
+   {
+    "short": "Celebrity Win Win's charity special gets people talking",
+    "headline": "*Celebrity Win Win's* charity special gets people talking",
+    "what": "Spoiler warning: a celebrity special of ITV's Celebrity Win Win with Postcode Lottery aired on Saturday. LADbible reports a contestant won £1m for the Royal Voluntary Service, which it says is the largest cash prize of its kind in UK TV history, beating the £500,000 won on Who Wants to Be a Millionaire? in 2006. The final-round opponent took £50,000 for Trussell. The show is hosted by Mel Giedroyc and Sue Perkins.",
+    "why": "A big, feel-good TV moment from Saturday night. Single source, the ITV broadcast was not checked.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Instagram & TikTok",
+    "source": "LADbible, 20 Dec (single source)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/entertainment/tv/tasha-ghouri-celebrity-win-postcode-lottery-million-488087-20261220",
+    "spoiler": true
+   },
+   {
+    "short": "Timothée Chalamet's SNL closing speech goes viral",
+    "headline": "*Timothée Chalamet's* SNL closing speech goes viral",
+    "what": "LADbible says Chalamet hosted Saturday Night Live for the fourth time and, in the closing Goodnights segment, gave an unscripted speech urging “guardrails” on AI. Anya Taylor-Joy and Jason Momoa appeared to promote Dune: Part Three. The show is US, so the UK conversation is online clips.",
+    "why": "A US moment travelling to UK feeds, with a film tie-in. Single source.",
+    "momentum": "Peaking",
+    "region": "Global",
+    "platform": "X & TikTok",
+    "source": "LADbible, 20 Dec (single source)",
+    "credit": "NBC via LADbible",
+    "url": "https://www.ladbible.com/entertainment/celebrity/timothee-chalamet-snl-speech-ai-guardrails-warning-swear-970549-20261220",
+    "image": "images/chalamet-snl-ai-speech.jpg"
+   },
+   {
+    "short": "Avengers: Doomsday posts a record global opening weekend",
+    "headline": "*Avengers: Doomsday* posts a record global opening weekend",
+    "what": "TheWrap reports a $975m global opening for Avengers: Doomsday, calling it the biggest box office weekend ever, and CNBC backs up the record US weekend. TheWrap lists the UK opening weekend at $55.9m in dollars, and we could not confirm whether that includes Ireland. Dune: Part Three opened alongside it.",
+    "why": "The week's biggest entertainment story, with the whole film conversation still moving. Figures are TheWrap's and CNBC's, not Disney's.",
+    "momentum": "Peaking",
+    "region": "Global",
+    "platform": "X, TikTok & Instagram",
+    "source": "TheWrap, 20 Dec; CNBC, 20 Dec",
+    "credit": "Disney via TheWrap",
+    "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/",
+    "image": "images/avengers-doomsday-record-opening.jpg"
+   }
+  ],
+  "platform": [
+   {
+    "short": "Threads works to improve the reach of link posts",
+    "headline": "*Threads* works to improve the reach of link posts",
+    "what": "Social Media Today reports Threads has improved how it spots low-quality and scam links and now weighs earlier how likely someone is to open a link. Creators can also link a podcast or Substack directly from their profile. We could not trace Threads' own post.",
+    "why": "Good news for brands sharing links on Threads. Single source, so don't promise reach changes.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Threads",
+    "source": "Social Media Today, 20 Dec (single source)",
+    "credit": "Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/"
+   },
+   {
+    "short": "LinkedIn shares new CTV ad results from advertisers",
+    "headline": "*LinkedIn* shares new CTV ad results from advertisers",
+    "what": "Social Media Today says LinkedIn reports Atlassian saw a 120% lift in lower-funnel engagement after using CTV ads, and ServiceNow a 50% engagement lift with a 27% drop in cost-per-click. LinkedIn suggests treating CTV as the first step of a connected journey and retargeting viewers. These are LinkedIn-reported customer results.",
+    "why": "B2B proof points for connected-TV ads. Not directly client-relevant today.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "LinkedIn",
+    "source": "Social Media Today, 20 Dec (single source)",
+    "credit": "Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/"
+   },
+   {
+    "short": "YouTube adds AI-assisted effect creation for Shorts",
+    "headline": "*YouTube* adds AI-assisted effect creation for Shorts",
+    "what": "Social Media Today reports Effect Maker now lets creators build Shorts effects by describing them and refining them in conversation. The AI features are not currently available in the EU or the UK.",
+    "why": "Worth knowing, but not usable in the UK yet. Single source.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "Social Media Today, 20 Dec (single source)",
+    "credit": "Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Mon 21 Dec",
+   "title": "Royal Mail last posting, 1st Class",
+   "note": "Also Tracked 24. Special Delivery Guaranteed is Wed 23 Dec. Dates are from press reports quoting Royal Mail, so check royalmail.com."
+  },
+  {
+   "when": "Thu 24 Dec",
+   "title": "Christmas number one race closes",
+   "note": "Counting ends at 11.59pm, per Official Charts."
+  },
+  {
+   "when": "Thu 24 Dec",
+   "title": "TransPennine Express strikes",
+   "note": "RMT action also on Sun 27 and Thu 31 Dec, per National Rail. No timetable published yet, so check before travelling."
+  },
+  {
+   "when": "Fri 25 Dec",
+   "title": "Christmas number one revealed",
+   "note": "On Radio 1's Official Chart, 1pm to 3pm, per Official Charts."
+  },
+  {
+   "when": "Sat 26 Dec",
+   "title": "Boxing Day football",
+   "note": "Seven Premier League matches, per the Premier League's October list. Check for changes."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Avengers: Doomsday's opening weekend",
+     "idea": "A thank-you-to-fans post for the opening weekend of a Disney+ title.",
+     "note": "Disney UK approval first, and no figures in posts."
+    },
+    {
+     "from": "Chalamet's SNL speech",
+     "idea": "A “movie-night energy” festive fan prompt.",
+     "note": "Don't use the AI comments or the SNL clip."
+    }
+   ],
+   "watch": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Christmas number one race",
+     "idea": "A “family Christmas playlist” post with a vote for the best festive song.",
+     "note": "Don't name artists or songs."
+    },
+    {
+     "from": "Last-posting dates",
+     "idea": "A “finish the wrapping” family reminder.",
+     "note": "Keep it light, no brand tie-ins."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Royal Mail last posting dates",
+     "idea": "A “last order dates” reminder for Disney Store gifts.",
+     "note": "Use Disney Store's own cut-offs, not Royal Mail's."
+    },
+    {
+     "from": "Christmas number one race",
+     "idea": "A “wrap and wait for Christmas Day” countdown post.",
+     "note": "No Marvel content without licensing sign-off."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Christmas number one race",
+     "idea": "A “Christmas playlist and pasta night” post.",
+     "note": "Don't name artists or songs."
+    },
+    {
+     "from": "Boxing Day football",
+     "idea": "A “quick pasta before kick-off” post.",
+     "note": "Don't name teams or broadcasters."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Boxing Day football",
+     "idea": "A “pre-match fuel” or “walk it off” Boxing Day short.",
+     "note": "No health or performance claims beyond the approved list."
+    },
+    {
+     "from": "Threads link reach",
+     "idea": "Test sharing a recipe link on Threads this week.",
+     "note": "Don't promise a reach lift."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Christmas number one race",
+     "idea": "A “cosiest sofa for the Christmas playlist” post.",
+     "note": "No price or sale wording without approval."
+    },
+    {
+     "from": "Boxing Day football",
+     "idea": "A “sofa seats for Boxing Day” light post.",
+     "note": "Don't mention teams or fixtures."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
