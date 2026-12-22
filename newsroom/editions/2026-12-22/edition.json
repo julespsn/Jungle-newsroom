@@ -1,0 +1,253 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Tuesday 22 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Christopher Lloyd's “88 and still showing up” gym post",
+    "headline": "*Christopher Lloyd's* “88 and still showing up” gym post",
+    "what": "LADbible says the Back to the Future star posted a gym selfie on Instagram on Sunday, flexing with a weight beside his stepson and manager, with the caption “88 and still showing up”. Fans joked about the film's 88mph, with comments like “Keep that treadmill under 88, Doc”. The article gives no like or comment counts, and we did not open the Instagram post.",
+    "why": "A feel-good fan-joke moment with a built-in film reference. The image is a convention photo, not the selfie. Single source.",
+    "momentum": "Peaking",
+    "region": "Global",
+    "platform": "Instagram",
+    "source": "LADbible, 21 Dec (single source)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/entertainment/celebrity/back-to-the-future-christopher-lloyd-gym-selfie-fitness-routine-930251-20261221",
+    "image": "images/christopher-lloyd-88-gym-post.jpg"
+   },
+   {
+    "short": "Fans split on the Harry Potter series' new Lucius Malfoy look",
+    "headline": "Fans split on the *Harry Potter series'* new Lucius Malfoy look",
+    "what": "UNILAD says a new image from HBO's Harry Potter series shows Johnny Flynn's Lucius with a blonde curtain hairstyle and glasses. One X user called it “a wannabe biker guy from the 60s”, while another wrote “He looks so cool”. The article gives no engagement figures and we could not open the X posts. Selectra UK, citing HBO's schedule, says the first two episodes land on Christmas Day at 8am UK.",
+    "why": "A fandom reaction building towards Christmas Day. No image used, as the still includes a child. Single source for the reactions.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "X & Reddit",
+    "source": "UNILAD, 21 Dec (single source)",
+    "credit": "UNILAD",
+    "url": "https://www.unilad.com/film-and-tv/harry-potter-hbo-series-lucius-malfoy-084152-20261221"
+   },
+   {
+    "short": "Luke Littler's “flatty” dart at Ally Pally",
+    "headline": "*Luke Littler's* “flatty” dart at Ally Pally",
+    "what": "SPORTbible says Littler threw a “flatty”, a dart landing flat so it does not block the next one, and then hit double one. Wayne Mardle was described as “loving it” on commentary, and fans online called the shot “outrageous”. The article names no specific pundits.",
+    "why": "A single shot that travels well as a clip. Fading as the Worlds go on a Christmas break. Single source.",
+    "momentum": "Fading",
+    "region": "UK",
+    "platform": "Sky Sports & X",
+    "source": "SPORTbible, 21 Dec (single source)",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/darts/luke-littler-flatty-technique-world-darts-championship-adam-sevada-142978-20261221"
+   },
+   {
+    "short": "A Pembrokeshire carol-service post goes viral",
+    "headline": "A *Pembrokeshire* carol-service post goes viral",
+    "what": "LADbible says a Facebook post advertising a carol service at St Andrew's Church in Narberth, with a portrait of the vicar, gathered over two million views and thousands of comments. Almost 200 people attended on 17 December despite heavy rain and wind, and the vicar told GMB it was “a global phenomenon this Christmas”. The article does not say who made the original post.",
+    "why": "A small-church Christmas moment reaching national TV. No image used, as the best picture is a close-up of a private individual. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Facebook & ITV GMB",
+    "source": "LADbible, 21 Dec (single source)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/news/uk-news/reverend-robert-moore-hot-priest-gmb-243403-20261221"
+   }
+  ],
+  "platform": [
+   {
+    "short": "Musk says X will remove engagement counts from the main feed",
+    "headline": "*X* will remove engagement counts from the main feed, Musk says",
+    "what": "Newsweek reports Elon Musk said X will remove likes, replies, reposts and quotes from the main feed, with numbers shown only after tapping into a post. He gave no timeframe, so this is a statement of intent, not a confirmed rollout.",
+    "why": "Could change how brands read performance on X. Don't plan around it yet. Single source.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "X",
+    "source": "Newsweek via Yahoo Tech, 21 Dec (single source)",
+    "credit": "Newsweek",
+    "url": "https://tech.yahoo.com/social-media/articles/elon-musk-says-x-change-162200211.html"
+   },
+   {
+    "short": "Mosseri says “link in bio” won't hurt Instagram reach",
+    "headline": "*Mosseri* says “link in bio” won't hurt Instagram reach",
+    "what": "Social Media Today reports Instagram head Adam Mosseri posted that saying “link in bio”, “sale” or “algorithm” does not reduce reach: “it's not true”. The article says overly promotional content might still hurt reach. We did not open Mosseri's original post.",
+    "why": "Useful guidance for brand captions. Guidance, not a product launch. Single source.",
+    "momentum": "Peaking",
+    "region": "Global",
+    "platform": "Instagram",
+    "source": "Social Media Today, 20 Dec (single source)",
+    "credit": "Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/"
+   },
+   {
+    "short": "Pinterest upgrades how it picks ads for shopping",
+    "headline": "*Pinterest* upgrades how it picks ads for shopping",
+    "what": "Social Media Today says Pinterest updated its ad retrieval system for shopping in Homefeed, Related Pins and Search, and reports Pinterest-reported gains including US return on ad spend up 9.0%. We could not open Pinterest's own engineering post, so the figures are unverified against it.",
+    "why": "Mainly a technical update for advertisers, with Pinterest's own numbers. Single source.",
+    "momentum": "Peaking",
+    "region": "Global",
+    "platform": "Pinterest",
+    "source": "Social Media Today, 21 Dec (single source)",
+    "credit": "Social Media Today",
+    "url": "https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520/"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Wed 23 Dec",
+   "title": "Royal Mail last posting, Special Delivery",
+   "note": "Per press reports quoting Royal Mail. Check royalmail.com, as sources differ on small details."
+  },
+  {
+   "when": "Thu 24 Dec",
+   "title": "Christmas number one race closes",
+   "note": "Counting ends at 11.59pm, per Official Charts."
+  },
+  {
+   "when": "Thu 24 Dec",
+   "title": "TransPennine Express strikes",
+   "note": "RMT action also on Sun 27 and Thu 31 Dec, per National Rail. No timetable published yet."
+  },
+  {
+   "when": "Fri 25 Dec",
+   "title": "Christmas number one revealed",
+   "note": "On Radio 1's Official Chart, 1pm to 3pm. The Harry Potter series starts the same morning at 8am, per Selectra UK."
+  },
+  {
+   "when": "Sat 26 Dec",
+   "title": "Boxing Day football and The Big Fat Quiz",
+   "note": "Seven Premier League matches per the October list, and Channel 4's Big Fat Quiz of the Year. Check for changes."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Christopher Lloyd's “88 and still showing up”",
+     "idea": "A “showing up for movie night” fan prompt for a Disney+ title.",
+     "note": "Don't name the actor or the film. Disney UK approval first."
+    },
+    {
+     "from": "Mosseri on link in bio",
+     "idea": "Test a plain “link in bio” caption on a Disney+ post.",
+     "note": "Disney UK approval first."
+    }
+   ],
+   "watch": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Fans split on the Harry Potter look",
+     "idea": "A “festive family movie night: vote your favourite” poll.",
+     "note": "Harry Potter is Warner Bros, so keep it generic."
+    },
+    {
+     "from": "Carol-service post",
+     "idea": "A “favourite carol” family comment prompt.",
+     "note": "No religious or personal references."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Royal Mail last posting dates",
+     "idea": "A “last order dates” reminder for Disney Store gifts.",
+     "note": "Use Disney Store's own cut-offs, not Royal Mail's."
+    },
+    {
+     "from": "Mosseri on link in bio",
+     "idea": "A shoppable caption test with “link in bio”.",
+     "note": "No Marvel or Hexed content without licensing sign-off."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Christmas number one race",
+     "idea": "A “Christmas playlist and pasta night” post.",
+     "note": "Don't name artists or songs."
+    },
+    {
+     "from": "Boxing Day football",
+     "idea": "A “quick pasta before kick-off” post.",
+     "note": "Don't name teams or broadcasters."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Christopher Lloyd's gym post",
+     "idea": "A “showing up” winter-training motivation short.",
+     "note": "Don't name the actor. No health or performance claims beyond the approved list."
+    },
+    {
+     "from": "Littler's flatty",
+     "idea": "A “precision” form-check themed short.",
+     "note": "Don't name the player or event."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Fans split on the Harry Potter look",
+     "idea": "A “festive screen-time on the sofa” post.",
+     "note": "Don't name the series."
+    },
+    {
+     "from": "Boxing Day football",
+     "idea": "A “sofa seats for Boxing Day” light post.",
+     "note": "No price or sale wording without approval."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
