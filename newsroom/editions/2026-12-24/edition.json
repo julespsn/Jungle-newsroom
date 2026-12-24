@@ -1,0 +1,230 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's *moving* now",
+ "dateLabel": "Thursday 24 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Zoe Sugg returns to YouTube after almost a year",
+    "headline": "*Zoe Sugg* returns to YouTube after almost a year",
+    "what": "LADbible says Zoe Sugg (Zoella) posted a 90-minute video, “Big Catch Up, New York And Festive Moments”, for her five million subscribers after an almost year-long break, her longest since she started in 2009. She said “I feel like an alien” on camera. We did not watch the video, and have left out the personal reasons she gave for the break.",
+    "why": "A big creator comeback landing on Christmas Eve. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "YouTube",
+    "source": "LADbible, 24 Dec (single source)",
+    "credit": "Zoe Sugg / YouTube via LADbible",
+    "url": "https://www.ladbible.com/entertainment/celebrity/zoe-sugg-cryptic-update-returns-youtube-after-a-year-620181-20261224",
+    "image": "images/zoe-sugg-youtube-return.jpg"
+   },
+   {
+    "short": "Home Alone fans baffled by a missing “creeps” line",
+    "headline": "*Home Alone* fans baffled by a missing “creeps” line",
+    "what": "UNILAD says fans believe a Wet Bandit says the church “gives them the creeps” in Home Alone, but the line is not in the film. An Instagram user checked a VHS copy and confirmed it, and the debate is running on Reddit's r/homealone. UNILAD says there is no sign it was edited out of newer versions, and cites Parade for Home Alone having over half a billion streaming hours on Disney+.",
+    "why": "A classic Mandela Effect row, with a Disney-owned title and Christmas viewing at its peak. No image used, as the still shows a child. Single source.",
+    "momentum": "Peaking",
+    "region": "Global",
+    "platform": "Instagram & Reddit",
+    "source": "UNILAD, 23 Dec (single source)",
+    "credit": "UNILAD",
+    "url": "https://www.unilad.com/film-and-tv/news/home-alone-mandela-effect-creepy-church-line-138440-20261223"
+   },
+   {
+    "short": "Jude Bellingham in tears at a Dudley honour",
+    "headline": "*Jude Bellingham* in tears at a Dudley honour",
+    "what": "SPORTbible says Bellingham was given the Freedom of the Borough of Dudley, the council's highest civic honour, at the Black Country Living Museum, and cried during the ceremony. He thanked teachers from Hagley Primary School, credited his family, and called the honour “truly humbling”. The article cites no social video.",
+    "why": "A warm moment from a high-profile player. The image is a file photo, not the ceremony. Single source, and no social clip found.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Press & social shares",
+    "source": "SPORTbible, 22 Dec (single source)",
+    "credit": "SPORTbible (file photo)",
+    "url": "https://www.sportbible.com/football/la-liga/real-madrid/jude-bellingham-england-dudley-award-682426-20261222",
+    "image": "images/jude-bellingham-file-photo.jpg"
+   },
+   {
+    "short": "ChrisMD takes a free-kick challenge against 10 Premier League players",
+    "headline": "*ChrisMD* takes a free-kick challenge against 10 Premier League players",
+    "what": "SPORTbible says YouTuber Chris Dixon (ChrisMD) tested a 2021 podcast claim that he was better at free kicks than many Premier League players. His video has 1.2m YouTube views, and against 10 players he finished with three wins, two draws and five losses. He said he “held my own” and suggested revisiting it. The upload date isn't stated.",
+    "why": "A football-creator format that travels well on YouTube. No image used, as the only picture was a sponsor composite. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "YouTube",
+    "source": "SPORTbible, 23 Dec (single source)",
+    "credit": "SPORTbible",
+    "url": "https://www.sportbible.com/football/premier-league/chrismd-free-kicks-premier-league-footballers-youtube-259293-20261223"
+   }
+  ],
+  "platform": [
+   {
+    "short": "Meta starts a marketing-science whitepaper series on AI",
+    "headline": "*Meta* starts a marketing-science whitepaper series on AI",
+    "what": "Meta published Chapter One of “From Output to Outcome”, titled “Transforming Marketing Science in the Era of AI”, on 22 Dec, with chapters two to six to follow. It proposes an “Impact Flywheel” and warns that time saved does not automatically equal business value. Social Media Today also covered it. This is thought leadership, not a product launch, and no regional availability is stated.",
+    "why": "Background reading for measurement conversations. Nothing to launch. A thin platform day: nothing else new and verifiable turned up.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Meta",
+    "source": "Meta for Business, 22 Dec; Social Media Today, 22 Dec",
+    "credit": "Meta",
+    "url": "https://business.meta.com/news/transforming-marketing-science-in-the-era-of-ai/?locale=en_US"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Thu 24 Dec",
+   "title": "Christmas number one race closes",
+   "note": "Counting ends at 11.59pm, per Official Charts."
+  },
+  {
+   "when": "Thu 24 Dec",
+   "title": "TransPennine Express strike",
+   "note": "A very limited service today, per National Rail (updated 24 Dec). Also Sun 27 and Thu 31 Dec."
+  },
+  {
+   "when": "Fri 25 Dec",
+   "title": "Christmas number one revealed",
+   "note": "On Radio 1's Official Chart between 1pm and 3pm, per Official Charts. Exact time not confirmed."
+  },
+  {
+   "when": "Fri 25 Dec",
+   "title": "Harry Potter series starts on HBO",
+   "note": "First two episodes from 8am, on a NOW Entertainment & HBO Max membership, per NOW."
+  },
+  {
+   "when": "Sat 26 Dec",
+   "title": "Boxing Day football",
+   "note": "Seven Premier League matches per the September list. Check for changes."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Home Alone's “creeps” line",
+     "idea": "A “what line do you swear is in it?” Christmas movie prompt for a Disney+ title.",
+     "note": "Home Alone is a live conversation, but use a licensed still, no child imagery. Disney UK approval first."
+    },
+    {
+     "from": "Zoe Sugg's comeback",
+     "idea": "Explore a festive creator collaboration idea.",
+     "note": "Don't name Zoe Sugg. Disney UK approval first."
+    }
+   ],
+   "watch": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "Home Alone Mandela Effect",
+     "idea": "A “family movie night quote quiz” post.",
+     "note": "No child imagery or film stills without sign-off."
+    },
+    {
+     "from": "Christmas Eve countdown",
+     "idea": "A “one more sleep” family comment prompt.",
+     "note": "Keep it generic."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Christmas number one race",
+     "idea": "A “wrap and wait for Christmas Day” countdown post.",
+     "note": "Don't name artists or songs."
+    },
+    {
+     "from": "Boxing Day football",
+     "idea": "A “gift receipt” reminder for Boxing Day.",
+     "note": "No Marvel or Hexed content without licensing sign-off."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "Christmas number one race",
+     "idea": "A “Christmas playlist and pasta night” post.",
+     "note": "Don't name artists or songs."
+    },
+    {
+     "from": "Boxing Day football",
+     "idea": "A “quick pasta before kick-off” post.",
+     "note": "Don't name teams or broadcasters."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "ChrisMD's free-kick challenge",
+     "idea": "A “practice makes progress” training short for Boxing Day.",
+     "note": "Don't name the YouTuber. No health or performance claims beyond the approved list."
+    },
+    {
+     "from": "Boxing Day to New Year",
+     "idea": "A “new year, new routine” teaser post.",
+     "note": "No performance claims. Hold until January."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "Home Alone Mandela Effect",
+     "idea": "A “festive film night on the sofa” post.",
+     "note": "Don't name the film."
+    },
+    {
+     "from": "Boxing Day football",
+     "idea": "A “sofa seats for Boxing Day” light post.",
+     "note": "No price or sale wording without approval."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
