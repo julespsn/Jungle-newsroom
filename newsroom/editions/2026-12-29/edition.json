@@ -1,0 +1,229 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's moving *now*",
+ "dateLabel": "Tuesday 29 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Martin Schindler hits a nine-darter at Ally Pally",
+    "headline": "*Martin Schindler* hits a nine-darter at Ally Pally",
+    "what": "Sky Sports says Schindler threw a perfect nine-darter at the World Darts Championship, the first at Alexandra Palace since 2024. It came in his round-three session, which Sky's schedule shows as a 4-2 win over Krzysztof Ratajski on Sun 27 Dec. Sky also ran a video on how German TV reacted. We could not confirm the exact date of the leg beyond that.",
+    "why": "A rare darts moment that travels well as a clip. No image used, as the only picture is Sky-branded. Single source.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Sky Sports, X & Instagram",
+    "source": "Sky Sports, 28 Dec (single source)",
+    "credit": "Sky Sports",
+    "url": "https://www.skysports.com/darts/video/13627937"
+   },
+   {
+    "short": "A late-night shock at the World Darts Championship",
+    "headline": "A late-night shock at the World Darts Championship",
+    "what": "Sky Sports says a seeded player was knocked out in round three on Mon 28 Dec after coming from 3-1 down to win 4-3, and that Sky has a video of his celebration. The same session saw Gary Anderson win 4-1 and Andrew Gilding win 4-2. Names and scores are held back here because the tournament is still running. Sky's last-16 order of play lists Littler v Dekker and Greaves v Cross for 7pm tonight.",
+    "why": "Spoiler warning: a result from a live tournament. The headline is neutral and no image is used, as Sky's picture shows the winning moment. Single source.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Sky Sports, TikTok & X",
+    "source": "Sky Sports, 28 Dec (single source)",
+    "credit": "Sky Sports",
+    "spoiler": true,
+    "url": "https://www.skysports.com/darts/news/13628094"
+   },
+   {
+    "short": "Werwulf used about 30 litres of fake blood, with cinema walkouts reported",
+    "headline": "*Werwulf* used about 30 litres of fake blood, with cinema walkouts reported",
+    "what": "LADbible, citing Variety, says Robert Eggers' Werwulf started with 20 litres of fake blood and used about 30, according to hair and makeup designer Christine Blundell. Aaron Taylor-Johnson's blood was hand-painted daily because stage blood cracks. LADbible reports audiences have walked out, and quotes Eggers saying there are no set rules for graphic content. No UK release date or certificate is given in the article.",
+    "why": "A gore-heavy film story that's built to be shared. No image used, as the only picture is an unlabelled screenshot. Single source.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "Film & social",
+    "source": "LADbible, 28 Dec (single source)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/entertainment/film/werwulf-film-fake-blood-walkouts-777507-20261228"
+   },
+   {
+    "short": "How to turn 28 days of annual leave into 61 days off in 2027",
+    "headline": "How to turn *28 days* of annual leave into 61 days off in 2027",
+    "what": "LADbible's explainer says you can stretch 28 days of leave into 61 days off using 2027's England bank holidays: New Year's Day on a Friday, Good Friday on 26 Mar, Easter Monday on 29 Mar, the early May bank holiday on 3 May and the spring bank holiday on 31 May. It also suggests ways to plan the end of this year. This is a service piece, not a breaking story.",
+    "why": "A New Year planning post that audiences save and share. No image used, as the picture is generic stock. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Web & social",
+    "source": "LADbible, 28 Dec (single source)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/news/uk-news/how-to-turn-28-days-annual-leave-into-61-days-off-2027-037082-20261228"
+   }
+  ],
+  "platform": [
+   {
+    "short": "YouTube can show your channel name to people you send a link to",
+    "headline": "*YouTube* can show your channel name to people you send a link to",
+    "what": "Dexerto, relaying Engadget and Cybernews, says YouTube's default sharing setting can show your channel name, with an option to message you, to someone who opens a video link you sent. It applies only when both users have adult accounts, the link is shared from the mobile share button and opened in the mobile app. It can be turned off under Privacy, in “Channel visibility for shared links”. The article says the feature reached the US in June and does not say whether it is live in the UK.",
+    "why": "A privacy setting creators may want to check. We found no YouTube primary source, so treat it as unconfirmed. Single source.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "YouTube",
+    "source": "Dexerto, 28 Dec (relaying Engadget; single source)",
+    "credit": "Dexerto",
+    "url": "https://www.dexerto.com/entertainment/youtube-can-show-your-name-to-anyone-you-send-a-video-link-to-how-to-turn-it-off-3439694/"
+   }
+  ]
+ },
+ "watch": [
+  {
+   "when": "Tue 29 Dec",
+   "title": "World Darts last 16 begins",
+   "note": "7pm: Littler v Dekker and Greaves v Cross, per Sky Sports. Also midweek Premier League on Tue and Wed, provisional."
+  },
+  {
+   "when": "Thu 31 Dec",
+   "title": "TransPennine Express strike",
+   "note": "All TPE routes, timetable not yet known, per National Rail (updated 28 Dec)."
+  },
+  {
+   "when": "Thu 31 Dec",
+   "title": "New Year's Eve in London",
+   "note": "Fireworks 8pm to 12.30am, tickets sold out per the Mayor's page. BBC One coverage at midnight."
+  },
+  {
+   "when": "Fri 1 Jan",
+   "title": "The Traitors series 5 starts",
+   "note": "BBC One at 8pm, per BBC schedules."
+  },
+  {
+   "when": "Fri 1 to Sun 3 Jan",
+   "title": "World Darts quarters, semis and final",
+   "note": "Quarter-finals Fri 1 Jan, semis Sat 2 Jan, final Sun 3 Jan, per Sky Sports."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "2027 annual-leave planner",
+     "idea": "A “where would you book your days off?” comment prompt tied to Disney+ binge picks.",
+     "note": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+    },
+    {
+     "from": "The Traitors on 1 Jan",
+     "idea": "A “New Year's Day sofa night” post for a Disney+ title.",
+     "note": "Don't name the BBC show."
+    }
+   ],
+   "watch": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "2027 bank holidays",
+     "idea": "A “family days out in 2027” planner post.",
+     "note": "Keep it generic. No box-office or ratings claims about Hexed."
+    },
+    {
+     "from": "New Year's Eve",
+     "idea": "A “sleepover-friendly film night” idea.",
+     "note": "No child imagery or film stills without sign-off."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "2027 annual-leave planner",
+     "idea": "A “new year wishlist” post for January.",
+     "note": "No sale or price wording without approval."
+    },
+    {
+     "from": "New Year's Eve countdown",
+     "idea": "A “one more sleep” teaser.",
+     "note": "No Marvel or Hexed content without licensing sign-off."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "New Year's Eve in London",
+     "idea": "A “New Year's Eve supper at home” post.",
+     "note": "Don't name celebrities, brands or retailers."
+    },
+    {
+     "from": "Darts on Tuesday night",
+     "idea": "A “quick pasta before the darts” post.",
+     "note": "Don't name players, events or broadcasters."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Darts last 16 tonight",
+     "idea": "A “precision and routine” training short.",
+     "note": "Don't name players or events. No health or performance claims beyond the approved list."
+    },
+    {
+     "from": "2027 annual-leave planner",
+     "idea": "A “plan your first workout” January post.",
+     "note": "Hold until 1 Jan."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "2027 bank holidays",
+     "idea": "A “bank-holiday sofa” light post.",
+     "note": "No price or sale wording without approval."
+    },
+    {
+     "from": "The Traitors on 1 Jan",
+     "idea": "A “New Year's Day sofa night” post.",
+     "note": "Don't name the show."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
