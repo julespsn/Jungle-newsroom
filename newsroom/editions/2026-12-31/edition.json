@@ -1,0 +1,227 @@
+{
+ "edition": "The daily",
+ "coverTitle": "The daily",
+ "coverSub": "what's moving *now*",
+ "dateLabel": "Thursday 31 December",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Nick Park is knighted in the New Year Honours",
+    "headline": "*Nick Park* is knighted in the New Year Honours",
+    "what": "The official New Year Honours 2027 list, published on gov.uk on 30 Dec, makes Nick Park a Knight Bachelor for services to the animation industry, the creative industries and charity. The list also names Sarah Millican, Shirley Ballas, Steph McGovern and Lando Norris (for services to motorsport and to charity) as MBEs. PinkNews has a celebrity roundup that matches the list. We have not found or checked any social reactions.",
+    "why": "The year's big UK civic moment, with plenty of famous names, and the list is official. No image used, as the only picture is a two-person composite. Corroborated by gov.uk.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "All platforms",
+    "source": "gov.uk, 30 Dec; PinkNews, 30 Dec",
+    "credit": "gov.uk",
+    "url": "https://www.gov.uk/government/publications/new-year-honours-list-2027"
+   },
+   {
+    "short": "Walt Disco split after 10 years and cancel their January UK tour",
+    "headline": "*Walt Disco* split after 10 years and cancel their January UK tour",
+    "what": "NME says the Glasgow band posted a statement on Instagram on Tue 29 Dec saying the band “has come to an end”. All upcoming dates are cancelled and ticket holders get refunds. They were due to start a UK headline tour in Nottingham on 25 Jan, finishing at King Tut's in Glasgow on 4 Feb, and released their third album in October.",
+    "why": "A band break-up that fans will want to talk about at the turn of the year. No image used, as the only picture is a licensed press photo. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Instagram & X",
+    "source": "NME, 30 Dec (single source)",
+    "credit": "NME",
+    "url": "https://www.nme.com/news/music/walt-disco-announce-split-after-10-years-together-cancel-all-upcoming-shows-3980027"
+   },
+   {
+    "short": "Alison Hammond says she is cutting back on TV in 2027",
+    "headline": "*Alison Hammond* says she is cutting back on TV in 2027",
+    "what": "PinkNews, relaying a Mirror interview, says Hammond's New Year's resolution is “more 'me' time”. She says she has cut back her work schedule a little and wants to grow vegetables and buy a greenhouse. She appears in Taskmaster's New Year Treat on Channel 4 at 9pm on Mon 4 and Tue 5 Jan, and has filmed a new Name That Tune for ITV. We have not seen the Mirror original.",
+    "why": "A warm New Year's resolution story with a TV tie-in for next week. No image used, as the only picture is a government-licensed photo. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "TV & Instagram",
+    "source": "PinkNews, 30 Dec (relaying the Mirror; single source)",
+    "credit": "PinkNews",
+    "url": "https://www.thepinknews.com/2026/12/30/alison-hammond-cutting-back-tv-2027/"
+   },
+   {
+    "short": "The UK's 20p drinks-container deposit scheme starts on 1 October 2027",
+    "headline": "The UK's *20p* drinks-container deposit scheme starts on 1 October 2027",
+    "what": "LADbible says the government's deposit return scheme starts on 1 Oct 2027, adding a 20p deposit to single-use drinks cans and plastic bottles from 150ml to 3 litres. The deposit can be reclaimed at return points in supermarkets, convenience stores and similar outlets. It is a service explainer, and the start date is nine months away.",
+    "why": "A consumer-rule explainer that tends to get saved and shared in New Year planning posts. No image used, as the only picture is generic stock. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "TikTok & Instagram",
+    "source": "LADbible, 30 Dec (single source)",
+    "credit": "LADbible",
+    "url": "https://www.ladbible.com/news/uk-news/uk-20p-deposit-drink-plastic-bottle-october-2027-694665-20261230"
+   },
+   {
+    "short": "AI finds a glitch to beat Super Mario Bros in 56.8 seconds",
+    "headline": "*AI* finds a glitch to beat Super Mario Bros in 56.8 seconds",
+    "what": "Dexerto says programmer Mikola Lysenko used several AI models to research the fastest possible finish of the 1985 NES game and published a tool-assisted speedrun on 25 Dec that reaches the ending in 56.8 seconds. It exploits a documented graphics-memory bug, using precise inputs so the game reads controller presses as program instructions. It is a tool-assisted run, not a normal playthrough. There is no UK angle in the article.",
+    "why": "A gaming and AI curiosity that does well on short video. No image used, as the only picture is a low-resolution game screenshot. Single source.",
+    "momentum": "Rising",
+    "region": "Global",
+    "platform": "TikTok, YouTube Shorts & X",
+    "source": "Dexerto, 30 Dec (single source)",
+    "credit": "Dexerto",
+    "url": "https://www.dexerto.com/gaming/ai-discovers-super-mario-bros-glitch-to-beat-41-year-old-nes-game-in-under-a-minute-3440205/"
+   }
+  ],
+  "platform": []
+ },
+ "watch": [
+  {
+   "when": "Thu 31 Dec",
+   "title": "TransPennine Express strike",
+   "note": "All TPE routes, “significantly less frequent”, per National Rail (updated 31 Dec, 04:05)."
+  },
+  {
+   "when": "Thu 31 Dec",
+   "title": "New Year's Eve on BBC One",
+   "note": "Graham Norton 10.30pm, Steps & Blue 11.30pm, fireworks live at midnight, per the BBC schedule."
+  },
+  {
+   "when": "Fri 1 Jan",
+   "title": "The Traitors series 5 starts",
+   "note": "BBC One at 8pm, after Gladiators: Celebrity Special at 6.30pm, per BBC schedules."
+  },
+  {
+   "when": "Fri 1 to Sun 3 Jan",
+   "title": "World Darts quarters to final",
+   "note": "Quarters Fri 1 Jan, semis Sat 7.30pm, final Sun 8pm, per BBC Sport."
+  },
+  {
+   "when": "Mon 4 and Tue 5 Jan",
+   "title": "Taskmaster's New Year Treat",
+   "note": "Channel 4 at 9pm on both nights, per Chortle."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "New Year Honours",
+     "idea": "A “who would you knight?” fun-fact comment prompt for a Disney+ title.",
+     "note": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+    },
+    {
+     "from": "Taskmaster's New Year Treat",
+     "idea": "A “first binge of 2027” Disney+ watchlist post.",
+     "note": "Don't name Channel 4 or the show."
+    }
+   ],
+   "watch": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "New Year resolutions",
+     "idea": "A “family resolution jar” idea for 1 Jan.",
+     "note": "No box-office or ratings claims about Hexed."
+    },
+    {
+     "from": "The Traitors on 1 Jan",
+     "idea": "A “family game night” idea.",
+     "note": "Don't name the show."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "New Year's Eve countdown",
+     "idea": "A “new year, new wishlist” teaser for January.",
+     "note": "No sale or price wording without approval."
+    },
+    {
+     "from": "New Year Honours",
+     "idea": "A “start the year in style” post.",
+     "note": "No Marvel or Hexed content without licensing sign-off."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "New Year's Eve on BBC One",
+     "idea": "A “midnight supper” post for 31 Dec.",
+     "note": "Don't name celebrities, brands or retailers."
+    },
+    {
+     "from": "Alison Hammond's greenhouse",
+     "idea": "A “grow your own tomatoes” seasonal post.",
+     "note": "Don't name the TV presenter."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "New Year resolutions",
+     "idea": "A “first workout of 2027” training short for 1 Jan.",
+     "note": "Don't name players or events. No health or performance claims beyond the approved list."
+    },
+    {
+     "from": "Darts quarter-finals on 1 Jan",
+     "idea": "A “precision and routine” short.",
+     "note": "Hold until 1 Jan."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "New Year's Eve on BBC One",
+     "idea": "A “NYE sofa watch party” post.",
+     "note": "No price or sale wording without approval."
+    },
+    {
+     "from": "The Traitors on 1 Jan",
+     "idea": "A “New Year's Day sofa night” post.",
+     "note": "Don't name the show."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
