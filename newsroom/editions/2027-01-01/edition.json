@@ -1,0 +1,243 @@
+{
+ "edition": "Best of the week",
+ "coverTitle": "Best of the week",
+ "coverSub": "28 to 31 December, in *six* moments",
+ "dateLabel": "Friday 1 January",
+ "floorUrl": "https://claude.ai/artifact/QByUaU2dzAX6fAwH2X3jVb",
+ "sections": {
+  "saw": [
+   {
+    "short": "Nick Park is knighted in the New Year Honours",
+    "headline": "*Nick Park* is knighted in the New Year Honours",
+    "what": "The official New Year Honours 2027 list, published on gov.uk on 30 Dec, makes Nick Park a Knight Bachelor for services to the animation industry, the creative industries and charity. The list also names Sarah Millican, Shirley Ballas, Steph McGovern and Lando Norris (for services to motorsport and to charity) as MBEs. PinkNews has a celebrity roundup that matches the list. We have not found or checked any social reactions.",
+    "why": "The week's biggest UK civic moment, and the list is official. No image used, as the only picture is a two-person composite. Corroborated by gov.uk.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "All platforms",
+    "source": "gov.uk, 30 Dec; PinkNews, 30 Dec",
+    "credit": "gov.uk",
+    "url": "https://www.gov.uk/government/publications/new-year-honours-list-2027"
+   },
+   {
+    "short": "Beau Greaves is the first woman into the World Darts last 16",
+    "headline": "*Beau Greaves* is the first woman into the World Darts last 16",
+    "what": "Sky Sports said Greaves, 22, beat Jack Drayton 4-2 at Alexandra Palace on Sun 27 Dec to become the first woman to reach the fourth round of the World Darts Championship, passing Fallon Sherrock's 2020 run to round three. She averaged 98.97 and hit 10 maximums. The tournament is still running, so later results are left out.",
+    "why": "A history-making moment on a big Sky Sports stage. The image is an agency photo, not from the match. Single source.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Sky Sports, X & YouTube",
+    "source": "Sky Sports, 27 Dec (single source)",
+    "credit": "Sky Sports (agency photo)",
+    "url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+    "image": "images/beau-greaves-world-darts.jpg",
+    "spoiler": false
+   },
+   {
+    "short": "Last Christmas is Christmas number one for a record third time",
+    "headline": "*Last Christmas* is Christmas number one for a record third time",
+    "what": "Official Charts says Wham!'s Last Christmas is the 75th Official Christmas Number 1, with 19.8m combined UK streams over seven days. It is the first act to take the title three times with the same recording (also 2023 and 2024). The result was revealed on Radio 1 on 25 Dec. Official Charts adds that it is now the UK's most-streamed Christmas song ever, on 662.7m UK streams.",
+    "why": "A record result to end the Christmas chart race. No image used, as the only picture is a branded composite. Single source.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "Radio & streaming",
+    "source": "Official Charts, 25 Dec (single source)",
+    "credit": "Official Charts",
+    "url": "https://officialcharts.com/chart-news/wham-last-christmas-number-1-2026/"
+   },
+   {
+    "short": "Jeremy Clarkson shoots a James Blunt record in a beer feud",
+    "headline": "*Jeremy Clarkson* shoots a James Blunt record in a beer feud",
+    "what": "LADbible says James Blunt has refused to stock Clarkson's Hawkstone lager in his two London pubs. Clarkson replied with an Instagram clip of himself in ear defenders throwing a record in the air and shooting it, joking he is using CDs “to scare away the pigeons”. We have not seen the original posts.",
+    "why": "A light feud that is also a beer plug, so check brand comfort. The clip involves a shotgun. Single source.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Instagram & X",
+    "source": "LADbible, 29 Dec (single source)",
+    "credit": "Jeremy Clarkson / Instagram",
+    "url": "https://www.ladbible.com/entertainment/celebrity/jeremy-clarkson-uses-james-blunt-albums-for-shooting-practice-546211-20261229",
+    "image": "images/clarkson-blunt-feud.jpg"
+   },
+   {
+    "short": "The Traitors series 5 starts tonight on BBC One",
+    "headline": "*The Traitors* series 5 starts tonight on BBC One",
+    "what": "The BBC One schedule confirms The Traitors series 5, episode 1 of 12, at 8pm tonight, followed by The Traitors: Uncloaked at 9.05pm. LADbible reported Claudia Winkleman saying in a press release: “This one feels very different but I'm afraid I can't say more than that.” No cast details or results are given here.",
+    "why": "The biggest TV launch for social this week, with the time confirmed by two sources. The image is BBC promotional art.",
+    "momentum": "Peaking",
+    "region": "UK",
+    "platform": "TV, X & TikTok",
+    "source": "LADbible, 29 Dec; BBC schedule",
+    "credit": "BBC (promotional image)",
+    "url": "https://www.ladbible.com/entertainment/tv/traitors-new-claudia-winkleman-very-different-interview-664367-20261229",
+    "image": "images/traitors-series-5-key-art.jpg"
+   },
+   {
+    "short": "New UK subscription rules start today",
+    "headline": "New UK *subscription* rules start today",
+    "what": "Government guidance says the new subscription-contract rules apply to contracts entered into on or after 1 Jan 2027, and do not cover existing contracts. The guidance covers cancelling without a fee and a 14-day cooling-off period after a free trial or a long-contract auto-renewal. UNILAD also ran the story on 31 Dec. We could not open the regulations themselves, so check the detail before posting.",
+    "why": "A rule change that affects how people talk about subscriptions in January. No image used, as the only picture is a generic Downing Street photo. Corroborated by gov.uk guidance and UNILAD.",
+    "momentum": "Rising",
+    "region": "UK",
+    "platform": "Facebook, Instagram & TikTok",
+    "source": "gov.uk guidance, Dec 2026; UNILAD, 31 Dec",
+    "credit": "gov.uk",
+    "url": "https://www.unilad.com/news/uk-news/uk-new-subscription-rules-978455-20261231"
+   }
+  ],
+  "platform": []
+ },
+ "watch": [
+  {
+   "when": "Fri 1 Jan",
+   "title": "The Traitors series 5 starts",
+   "note": "BBC One at 8pm, after Gladiators: Celebrity Special at 6.30pm, per the BBC schedule."
+  },
+  {
+   "when": "Fri 1 to Sun 3 Jan",
+   "title": "World Darts quarters to final",
+   "note": "Quarters Fri 12.30pm and 7pm, semis Sat 7.30pm, final Sun 8pm, per Sky Sports."
+  },
+  {
+   "when": "Sat 2 Jan",
+   "title": "The Traitors episode 2",
+   "note": "BBC One at 8pm, per the BBC schedule."
+  },
+  {
+   "when": "Mon 4 and Tue 5 Jan",
+   "title": "Taskmaster's New Year Treat",
+   "note": "Channel 4 at 9pm on both nights, per Chortle."
+  },
+  {
+   "when": "Tue 5 Jan",
+   "title": "Premier League midweek",
+   "note": "Games at 7.30pm and 8.15pm, per Sky Sports' fixtures page. Check for changes."
+  }
+ ],
+ "desks": [
+  {
+   "id": "disney",
+   "name": "Disney UK",
+   "short": "Disney UK",
+   "byline": "Pip · Disney UK desk",
+   "color": "#4a74c9",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "A new year of watchlists",
+     "idea": "A “what's on your 2027 watchlist?” comment prompt for Disney+.",
+     "note": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+    },
+    {
+     "from": "The Traitors starts tonight",
+     "idea": "A “New Year's Day sofa night” post for a Disney+ title.",
+     "note": "Don't name the BBC show."
+    }
+   ],
+   "watch": "No Doomsday box-office or review reactions in client posts. Disney UK approval first."
+  },
+  {
+   "id": "family",
+   "name": "Disney Family UK",
+   "short": "Disney Family",
+   "byline": "Bo · Disney Family UK desk",
+   "color": "#a983cf",
+   "logo": "logos/disney.png",
+   "ideas": [
+    {
+     "from": "New Year resolutions",
+     "idea": "A “family resolution jar” idea for the first weekend of 2027.",
+     "note": "No box-office or ratings claims about Hexed."
+    },
+    {
+     "from": "Taskmaster's New Year Treat",
+     "idea": "A “family game night” idea for 4 Jan.",
+     "note": "Don't name Channel 4 or the show."
+    }
+   ],
+   "watch": "No box-office or ratings claims about Hexed."
+  },
+  {
+   "id": "store",
+   "name": "Disney Store UK",
+   "short": "Disney Store",
+   "byline": "Lulu · Disney Store UK desk",
+   "color": "#d4567f",
+   "logo": "logos/disney-store.png",
+   "ideas": [
+    {
+     "from": "Subscription rules start today",
+     "idea": "A “time to check your subscriptions” wishlist post.",
+     "note": "No sale or price wording without approval."
+    },
+    {
+     "from": "New Year Honours",
+     "idea": "A “start the year in style” post.",
+     "note": "No Marvel or Hexed content without licensing sign-off."
+    }
+   ],
+   "watch": "No Marvel or Hexed content without licensing sign-off."
+  },
+  {
+   "id": "muti",
+   "name": "Mutti UK",
+   "short": "Mutti",
+   "byline": "Kiki · Mutti UK desk",
+   "color": "#d8302b",
+   "logo": "logos/mutti.png",
+   "ideas": [
+    {
+     "from": "New Year Honours",
+     "idea": "A “first supper of 2027” post.",
+     "note": "Don't name celebrities, brands or retailers."
+    },
+    {
+     "from": "Darts final weekend",
+     "idea": "A “quick pasta between sessions” post for 2 Jan.",
+     "note": "Don't name players, events or broadcasters."
+    }
+   ],
+   "watch": "Don’t name celebrities, brands or retailers in client posts."
+  },
+  {
+   "id": "on",
+   "name": "Optimum Nutrition UK",
+   "short": "Optimum Nutrition",
+   "byline": "Rex · Optimum Nutrition UK desk",
+   "color": "#c9962c",
+   "logo": "logos/on.png",
+   "ideas": [
+    {
+     "from": "Darts quarter-finals today",
+     "idea": "A “precision and routine” short for 1 Jan.",
+     "note": "Don't name players or events. No health or performance claims beyond the approved list."
+    },
+    {
+     "from": "New year, new routine",
+     "idea": "A “first session of 2027” post.",
+     "note": "Hold until the weekend."
+    }
+   ],
+   "watch": "No health or performance claims beyond the approved list."
+  },
+  {
+   "id": "dfs",
+   "name": "DFS",
+   "short": "DFS",
+   "byline": "Dot · DFS desk",
+   "color": "#2f9c8f",
+   "logo": "logos/dfs.png",
+   "ideas": [
+    {
+     "from": "The Traitors starts tonight",
+     "idea": "A “New Year's Day sofa night” post.",
+     "note": "Don't name the show."
+    },
+    {
+     "from": "Darts final weekend",
+     "idea": "A “sofa seats for the final” light post.",
+     "note": "No price or sale wording without approval."
+    }
+   ],
+   "watch": "Any sale or price wording needs approval first."
+  }
+ ]
+}
